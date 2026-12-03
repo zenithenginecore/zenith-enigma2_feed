@@ -1,0 +1,20 @@
+Package: enigma2-plugin-extensions-transmission-mod
+Version: 4.1.4-r0
+Description: Transmission 4.1.4 BitTorrent client (statically linked for Vu+ 4K ARMv7). Zero external library dependencies.
+Section: network
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: transmission
+Depends: enigma2
+Provides: enigma2-plugin-extensions-transmission, transmission, transmission-client
+Replaces: enigma2-plugin-extensions-transmission, transmission, transmission-client
+Conflicts: enigma2-plugin-extensions-transmission, transmission, transmission-client
+Homepage: https://transmissionbt.com/
+Source: https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4.tar.xz
+Filename: enigma2-plugin-extensions-transmission-mod_4.1.4-r0_arm.ipk
+Size: 4385338
+MD5Sum: 3cdb6d50e54fe2b771a8842f3340092d
+SHA256Sum: 57f9e4bb6147946b2730672714ac02291a3fa684c9a191c59876789af79dcd8b
+

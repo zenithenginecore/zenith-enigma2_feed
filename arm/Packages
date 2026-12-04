@@ -77,6 +77,26 @@ Size: 51746
 MD5Sum: db466089ac37ac3bd489dddadd3f2631
 SHA256Sum: a886c4cdb0eeeda1be549680402bca0aef168690147e754ed47c71ecfc361683
 
+Package: enigma2-plugin-extensions-openwebif-mod
+Version: 1.5.2-r0
+Description: Control your receiver with a browser.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six
+Recommends: python-ipaddress
+Provides: enigma2-plugin-extensions-openwebif
+Replaces: enigma2-plugin-extensions-openwebif
+Conflicts: enigma2-plugin-extensions-openwebif
+Homepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif
+Filename: enigma2-plugin-extensions-openwebif-mod_1.5.2-r0_arm.ipk
+Size: 5234014
+MD5Sum: e8e3468e1993eaba054325c8e5204bd0
+SHA256Sum: 1f59389c3a6bd220ba5be18194bc375d5953f06f9b492b1dabbda0a9f9ccd7c4
+
 Package: enigma2-plugin-extensions-opkg-tools-mod
 Version: 1.4.1-r0
 Description: IPKG/OPKG Pack / Unpack Tools for Enigma2.

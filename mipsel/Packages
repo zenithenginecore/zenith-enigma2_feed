@@ -78,6 +78,26 @@ MD5Sum: 6e2df515663593dc556a130b3062d79d
 SHA256Sum: ed765ba4b094175e7fe2c71a36fb603e5d89b9e0902f079581d2437be73a0092
 
 Package: enigma2-plugin-extensions-openwebif-mod
+Version: 1.5.2-r1
+Description: Control your receiver with a browser.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six
+Recommends: python-ipaddress
+Provides: enigma2-plugin-extensions-openwebif
+Replaces: enigma2-plugin-extensions-openwebif
+Conflicts: enigma2-plugin-extensions-openwebif
+Homepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif
+Filename: enigma2-plugin-extensions-openwebif-mod_1.5.2-r1_mipsel.ipk
+Size: 6561892
+MD5Sum: 5be3c97001357ec48e099f06984d74e2
+SHA256Sum: e20a4e3f9d11049a8aedad6eff58559616d2763ebd442143759b5e955e86cc67
+
+Package: enigma2-plugin-extensions-openwebif-mod
 Version: 1.5.2-r0
 Description: Control your receiver with a browser.
 Section: extra

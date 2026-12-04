@@ -14,7 +14,7 @@ Conflicts: enigma2-plugin-extensions-transmission, transmission, transmission-cl
 Homepage: https://transmissionbt.com/
 Source: https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4.tar.xz
 Filename: enigma2-plugin-extensions-transmission-mod_4.1.4-r0_arm.ipk
-Size: 4385338
-MD5Sum: 3cdb6d50e54fe2b771a8842f3340092d
-SHA256Sum: 57f9e4bb6147946b2730672714ac02291a3fa684c9a191c59876789af79dcd8b
+Size: 4412184
+MD5Sum: 1b0c6e06aacaf02db669fb25c4bb2a40
+SHA256Sum: de78bc6d75ae9ac3dfb648e5ecceebb1522da5056d1b433a4e9166a09daa7e95
 

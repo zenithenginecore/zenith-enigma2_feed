@@ -1,3 +1,22 @@
+Package: enigma2-plugin-extensions-smarttaskmaster-mod
+Version: 2.0.0-r0
+Description: Intelligent Automated System, Maintenance & Task Daemon.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-core, python-json, python-subprocess
+Provides: enigma2-plugin-extensions-smarttaskmaster
+Replaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-startuptostandby
+Conflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-startuptostandby
+Homepage: https://github.com/zenithenginecore
+Filename: enigma2-plugin-extensions-smarttaskmaster-mod_2.0.0-r0_arm.ipk
+Size: 56002
+MD5Sum: bac8c4f6fb83914ec0b9cb0e9f1c5349
+SHA256Sum: dac9f77717cc629455a9a31a0f96107becdeb175b825e6643727df0d957edb88
+
 Package: enigma2-plugin-extensions-transmission-mod
 Version: 4.1.4-r0
 Description: Transmission 4.1.4 BitTorrent client (statically linked for Vu+ 4K ARMv7). Zero external library dependencies.

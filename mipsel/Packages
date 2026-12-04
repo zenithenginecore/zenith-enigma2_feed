@@ -1,3 +1,22 @@
+Package: enigma2-plugin-extensions-epgrefresh-mod
+Version: 4.0.1-r0
+Description: Automatically refreshes EPG data in background or standby.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-sqlite3, python-xml, python-codecs
+Provides: enigma2-plugin-extensions-epgrefresh
+Replaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel
+Conflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel
+Homepage: https://github.com/opendreambox/enigma2-plugins
+Filename: enigma2-plugin-extensions-epgrefresh-mod_4.0.1-r0_mipsel.ipk
+Size: 60444
+MD5Sum: 70c6da4e3a04cd98c5f95ce4c892e5a7
+SHA256Sum: 2f42b2c063de43ee16ceb19425edbf4695a77d2b3c48b9714730c0aa81d6f479
+
 Package: enigma2-plugin-extensions-smarttaskmaster-mod
 Version: 2.0.0-r0
 Description: Intelligent Automated System, Maintenance & Task Daemon.

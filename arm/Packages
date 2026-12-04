@@ -18,6 +18,26 @@ Size: 720618
 MD5Sum: 45645f8d5e504bcc8bf2f5a95dad7957
 SHA256Sum: d1b865cf68f9881c0bd399668b56eb76bf23bc4bc54b27b4a0caedd0761b3e7d
 
+Package: enigma2-plugin-extensions-enhancedmoviecenter-mod
+Version: 4.0.1-r0
+Description: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-json, python-html
+Recommends: python-requests, python-imaging, python-mutagen
+Provides: enigma2-plugin-extensions-enhancedmoviecenter
+Replaces: enigma2-plugin-extensions-enhancedmoviecenter
+Conflicts: enigma2-plugin-extensions-enhancedmoviecenter
+Homepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter
+Filename: enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r0_arm.ipk
+Size: 668794
+MD5Sum: 16c0cfc36843caf32f7b6e850c2716a0
+SHA256Sum: 9335eb37df2c52069ee188871a72151001dfd5cdbffcfe64c9b029231ad33758
+
 Package: enigma2-plugin-extensions-epgexport-mod
 Version: 1.5.1-r0
 Description: EPGExport exports EPG data from Enigma2 receivers.

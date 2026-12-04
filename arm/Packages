@@ -1,3 +1,23 @@
+Package: enigma2-plugin-extensions-automatic-fullbackup-mod
+Version: 7.3.1-r0
+Description: Automatic full backup and manual flashing for Broadcom based receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2
+Recommends: ofgwrite, zip, dosfstools, mtd-utils, mtd-utils-ubifs
+Provides: enigma2-plugin-extensions-automatic-fullbackup
+Replaces: enigma2-plugin-extensions-automatic-fullbackup
+Conflicts: enigma2-plugin-extensions-automatic-fullbackup
+Homepage: https://github.com/Dima73/automatic-full-backup
+Filename: enigma2-plugin-extensions-automatic-fullbackup-mod_7.3.1-r0_arm.ipk
+Size: 720618
+MD5Sum: 45645f8d5e504bcc8bf2f5a95dad7957
+SHA256Sum: d1b865cf68f9881c0bd399668b56eb76bf23bc4bc54b27b4a0caedd0761b3e7d
+
 Package: enigma2-plugin-extensions-epgrefresh-mod
 Version: 4.0.1-r0
 Description: Automatically refreshes EPG data in background or standby.

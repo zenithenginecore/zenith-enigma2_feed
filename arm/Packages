@@ -19,6 +19,26 @@ MD5Sum: 45645f8d5e504bcc8bf2f5a95dad7957
 SHA256Sum: d1b865cf68f9881c0bd399668b56eb76bf23bc4bc54b27b4a0caedd0761b3e7d
 
 Package: enigma2-plugin-extensions-enhancedmoviecenter-mod
+Version: 4.0.1-r1
+Description: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-json, python-html
+Recommends: python-requests, python-imaging, python-mutagen
+Provides: enigma2-plugin-extensions-enhancedmoviecenter
+Replaces: enigma2-plugin-extensions-enhancedmoviecenter
+Conflicts: enigma2-plugin-extensions-enhancedmoviecenter
+Homepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter
+Filename: enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r1_arm.ipk
+Size: 668926
+MD5Sum: f30d04bceeed04df14282b4df3e04b1f
+SHA256Sum: ebfff2d5d4914ae8389b3f7158c050003e349481cb78a25d13c2e756fc921892
+
+Package: enigma2-plugin-extensions-enhancedmoviecenter-mod
 Version: 4.0.1-r0
 Description: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.
 Section: extra

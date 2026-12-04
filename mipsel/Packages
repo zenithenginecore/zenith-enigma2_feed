@@ -57,6 +57,26 @@ Size: 60458
 MD5Sum: 6e2df515663593dc556a130b3062d79d
 SHA256Sum: ed765ba4b094175e7fe2c71a36fb603e5d89b9e0902f079581d2437be73a0092
 
+Package: enigma2-plugin-extensions-opkg-tools-mod
+Version: 1.4.1-r0
+Description: IPKG/OPKG Pack / Unpack Tools for Enigma2.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2
+Recommends: binutils
+Provides: enigma2-plugin-extensions-opkg-tools
+Replaces: enigma2-plugin-extensions-opkg-tools
+Conflicts: enigma2-plugin-extensions-opkg-tools
+Homepage: https://github.com/E2OpenPlugins
+Filename: enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_mipsel.ipk
+Size: 357052
+MD5Sum: c779700b34c863ad33679406b62b0f77
+SHA256Sum: 3f8a9a412b942b57f309701ef542ac6c86367410f05a3e6980b5a89ee2feffe7
+
 Package: enigma2-plugin-extensions-smarttaskmaster-mod
 Version: 2.0.0-r0
 Description: Intelligent Automated System, Maintenance & Task Daemon.

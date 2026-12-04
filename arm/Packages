@@ -13,9 +13,9 @@ Replaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukb
 Conflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel
 Homepage: https://github.com/opendreambox/enigma2-plugins
 Filename: enigma2-plugin-extensions-epgrefresh-mod_4.0.1-r0_arm.ipk
-Size: 51764
-MD5Sum: 7ac5b04862abce9da732b07f26964a99
-SHA256Sum: 1fa268820ac2e2857c7380d9f06cb5eba1ad52a9a2e24b9e0102f9230b1c520a
+Size: 51746
+MD5Sum: db466089ac37ac3bd489dddadd3f2631
+SHA256Sum: a886c4cdb0eeeda1be549680402bca0aef168690147e754ed47c71ecfc361683
 
 Package: enigma2-plugin-extensions-smarttaskmaster-mod
 Version: 2.0.0-r0

@@ -78,6 +78,26 @@ Size: 4259506
 MD5Sum: 3359d9c5aa477be0ea867e0617f5569c
 SHA256Sum: d7b4fbd2cc49559792857c22d5867fcf07351cf55c1ed55f6f6142d050ab0845
 
+Package: enigma2-plugin-skin-iflatfhd-mod
+Version: 7.1.1-r0
+Description: Full HD Skin for VTi images, powered by Nathanael and gordon55.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: vti-skins
+Depends: enigma2, enigma2-plugin-systemplugins-exteventinfohandler
+Recommends: enigma2-plugin-extensions-vweather3
+Provides: enigma2-plugin-skin-iflatfhd
+Replaces: enigma2-plugin-skin-iflatfhd
+Conflicts: enigma2-plugin-skin-iflatfhd
+Homepage: https://www.vuplus-support.org
+Filename: enigma2-plugin-skin-iflatfhd-mod_7.1.1-r0_arm.ipk
+Size: 7723372
+MD5Sum: ea6371743ef9872b00ae084fd58236b0
+SHA256Sum: 336d7ffa083963722ab8f39c3da54fd990fc810871735c67de04ccb0ecab8477
+
 Package: enigma2-plugin-systemplugins-fastchannelchange-mod
 Version: 16.0.1-r0
 Description: Fast Channel Change (FCC) allows instant channel switching on Vu+ receivers with FBC tuners.

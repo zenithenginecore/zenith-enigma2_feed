@@ -18,6 +18,26 @@ Size: 664674
 MD5Sum: f55aca3b2b3cb94f2f1271abfffd5e95
 SHA256Sum: a61b1cc6d90c66517b753d0f50b6364021dab4e90d5e02869f9067a4605134e3
 
+Package: enigma2-plugin-extensions-epgexport-mod
+Version: 1.5.1-r0
+Description: EPGExport exports EPG data from Enigma2 receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-xml, python-compression, python-pkgutil
+Recommends: python-backports-lzma, python-lzma
+Provides: enigma2-plugin-extensions-epgexport
+Replaces: enigma2-plugin-extensions-epgexport
+Conflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed
+Homepage: https://github.com/leaskovski/EPGExport
+Filename: enigma2-plugin-extensions-epgexport-mod_1.5.1-r0_arm.ipk
+Size: 35382
+MD5Sum: f57c2f03266fc6054cd86a98e348f2e9
+SHA256Sum: 968a24e6ba4f26f56858db3253691399c661ce45697e6675b4b3587758aa07cd
+
 Package: enigma2-plugin-extensions-transmission-mod
 Version: 4.1.4-r0
 Description: Transmission 4.1.4 BitTorrent client for Enigma2. Zero external library dependencies.

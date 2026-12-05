@@ -1,3 +1,23 @@
+Package: enigma2-plugin-extensions-automatic-fullbackup-mod
+Version: 7.3.1-r0
+Description: Automatic full backup and manual flashing for Broadcom and ARM based receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2
+Recommends: ofgwrite, zip, bzip2, dosfstools, mtd-utils, mtd-utils-ubifs
+Provides: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup
+Replaces: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup
+Conflicts: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup
+Homepage: https://github.com/Dima73/automatic-full-backup
+Filename: enigma2-plugin-extensions-automatic-fullbackup-mod_7.3.1-r0_mipsel.ipk
+Size: 859066
+MD5Sum: 496043b25bab7f960236488ab64c15f7
+SHA256Sum: d8e03fb79cee2badffc0668a6245a465cc4e074b590a9997b5fb0b363c5b6cb6
+
 Package: enigma2-plugin-extensions-enhancedmoviecenter-mod
 Version: 4.0.1-r0
 Description: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.

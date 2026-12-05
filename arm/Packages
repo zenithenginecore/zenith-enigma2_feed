@@ -79,6 +79,26 @@ MD5Sum: 16c0cfc36843caf32f7b6e850c2716a0
 SHA256Sum: 9335eb37df2c52069ee188871a72151001dfd5cdbffcfe64c9b029231ad33758
 
 Package: enigma2-plugin-extensions-epgexport-mod
+Version: 1.5.1-r1
+Description: EPGExport exports EPG data from Enigma2 receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-xml, python-compression, python-pkgutil
+Recommends: python-backports-lzma, python-lzma
+Provides: enigma2-plugin-extensions-epgexport
+Replaces: enigma2-plugin-extensions-epgexport
+Conflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed
+Homepage: https://github.com/leaskovski/EPGExport
+Filename: enigma2-plugin-extensions-epgexport-mod_1.5.1-r1_arm.ipk
+Size: 35366
+MD5Sum: 85a48507a16bff2b383bc4b1f2015ce2
+SHA256Sum: 7dfcc47a08024190b02e46f96bc5b2b664870e6f49e1ca3b689bbf54640d4ffc
+
+Package: enigma2-plugin-extensions-epgexport-mod
 Version: 1.5.1-r0
 Description: EPGExport exports EPG data from Enigma2 receivers.
 Section: extra

@@ -1,4 +1,24 @@
 Package: enigma2-plugin-extensions-automatic-fullbackup-mod
+Version: 7.3.1-r1
+Description: Automatic full backup and manual flashing for Broadcom and ARM based receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2
+Recommends: ofgwrite, zip, bzip2, dosfstools, mtd-utils, mtd-utils-ubifs
+Provides: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup
+Replaces: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup
+Conflicts: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup
+Homepage: https://github.com/Dima73/automatic-full-backup
+Filename: enigma2-plugin-extensions-automatic-fullbackup-mod_7.3.1-r1_mipsel.ipk
+Size: 858152
+MD5Sum: e15e611e62801107b64bfa3e91687d76
+SHA256Sum: 1d6f09c5f4cf767ff6f3402d0b8c5e70daa413638518f29aa6ad234be1003de3
+
+Package: enigma2-plugin-extensions-automatic-fullbackup-mod
 Version: 7.3.1-r0
 Description: Automatic full backup and manual flashing for Broadcom based receivers.
 Section: extra

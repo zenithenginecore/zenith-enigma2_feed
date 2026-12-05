@@ -38,6 +38,26 @@ Size: 39706
 MD5Sum: cba06d9d366d9a0de16f580683c26734
 SHA256Sum: 4e822c2df0c8d6b25eab2ce9562e19a2de283bee16d03c3e4312877a40536642
 
+Package: enigma2-plugin-extensions-opkg-tools-mod
+Version: 1.4.1-r0
+Description: IPKG/OPKG Pack / Unpack Tools for Enigma2.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2
+Recommends: binutils
+Provides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools
+Replaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools
+Conflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools
+Homepage: https://github.com/E2OpenPlugins
+Filename: enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_mipsel.ipk
+Size: 356410
+MD5Sum: 3356d7bf0f57a91f55c854a52d470520
+SHA256Sum: aedc3e70f865511a6fceb39872484bbb782698efd2f412291c6dfe8d316a6131
+
 Package: enigma2-plugin-extensions-transmission-mod
 Version: 4.1.4-r0
 Description: Transmission 4.1.4 BitTorrent client for Enigma2. Zero external library dependencies.

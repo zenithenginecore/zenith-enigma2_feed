@@ -77,3 +77,22 @@ Filename: enigma2-plugin-extensions-transmission-mod_4.1.4-r0_mipsel.ipk
 Size: 14160056
 MD5Sum: 8d8af5dd179e29b5abf5ae1fe2ffd852
 SHA256Sum: bff1e39370d03bf088d53f86c13703a38b2c1fbea619141e781168da7423a95f
+
+Package: enigma2-plugin-systemplugins-fastchannelchange-mod
+Version: 16.0.1-r0
+Description: Fast Channel Change (FCC) allows instant channel switching on Vu+ receivers with FBC tuners.
+Section: system
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: vti-systemplugins
+Depends: enigma2
+Provides: enigma2-plugin-systemplugins-fastchannelchange
+Replaces: enigma2-plugin-systemplugins-fastchannelchange
+Conflicts: enigma2-plugin-systemplugins-fastchannelchange
+Homepage: https://www.vuplus-support.org
+Filename: enigma2-plugin-systemplugins-fastchannelchange-mod_16.0.1-r0_mipsel.ipk
+Size: 26874
+MD5Sum: 1430b003efd743fe7e4a7d32ff9bb206
+SHA256Sum: ce2305d2e6694ade8e36ec9f777d4e2cbd02c41df2fb676f12f94bdcf1d1f21c

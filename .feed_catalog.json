@@ -20,6 +20,11 @@
       "filename": "enigma2-plugin-extensions-epgrefresh-mod_4.0.1-r0_arm.ipk",
       "stanza": "Package: enigma2-plugin-extensions-epgrefresh-mod\nVersion: 4.0.1-r0\nDescription: Automatically refreshes EPG data in background or standby.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-sqlite3, python-xml, python-codecs\nProvides: enigma2-plugin-extensions-epgrefresh\nReplaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel\nConflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel\nHomepage: https://github.com/opendreambox/enigma2-plugins\nFilename: enigma2-plugin-extensions-epgrefresh-mod_4.0.1-r0_arm.ipk\nSize: 55310\nMD5Sum: ab91eca205de0eae9a832d58f93d4d39\nSHA256Sum: 1b1e57640209e43481bfa21016cce92b3ffa4eba6ae97ccd24c97599d1107377"
     },
+    "enigma2-plugin-extensions-openwebif-mod": {
+      "version": "1.5.2-r0",
+      "filename": "enigma2-plugin-extensions-openwebif-mod_1.5.2-r0_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-openwebif-mod\nVersion: 1.5.2-r0\nDescription: Control your receiver with a browser.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six\nRecommends: python-ipaddress, aio-grab\nProvides: enigma2-plugin-extensions-openwebif\nReplaces: enigma2-plugin-extensions-openwebif\nConflicts: enigma2-plugin-extensions-openwebif\nHomepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif\nFilename: enigma2-plugin-extensions-openwebif-mod_1.5.2-r0_arm.ipk\nSize: 5234096\nMD5Sum: 6b5e76c9f9091e252dc53812cbce3270\nSHA256Sum: 5ecc4a6e04bd7abccc95aa77e45b304ffec6286e631f0ab8d93af247554102f0"
+    },
     "enigma2-plugin-extensions-opkg-tools-mod": {
       "version": "1.4.1-r0",
       "filename": "enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_arm.ipk",
@@ -66,6 +71,11 @@
       "version": "4.0.1-r0",
       "filename": "enigma2-plugin-extensions-epgrefresh-mod_4.0.1-r0_mipsel.ipk",
       "stanza": "Package: enigma2-plugin-extensions-epgrefresh-mod\nVersion: 4.0.1-r0\nDescription: Automatically refreshes EPG data in background or standby.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-sqlite3, python-xml, python-codecs\nProvides: enigma2-plugin-extensions-epgrefresh\nReplaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel\nConflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel\nHomepage: https://github.com/opendreambox/enigma2-plugins\nFilename: enigma2-plugin-extensions-epgrefresh-mod_4.0.1-r0_mipsel.ipk\nSize: 64338\nMD5Sum: 6fd702b4bb5f08906138b33289f055c5\nSHA256Sum: 0945c84351251bd8d0b0c8e0fa8ab03c7889579e97852a4ec74dca204d156c2e"
+    },
+    "enigma2-plugin-extensions-openwebif-mod": {
+      "version": "1.5.2-r0",
+      "filename": "enigma2-plugin-extensions-openwebif-mod_1.5.2-r0_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-openwebif-mod\nVersion: 1.5.2-r0\nDescription: Control your receiver with a browser.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six\nRecommends: python-ipaddress, aio-grab\nProvides: enigma2-plugin-extensions-openwebif\nReplaces: enigma2-plugin-extensions-openwebif\nConflicts: enigma2-plugin-extensions-openwebif\nHomepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif\nFilename: enigma2-plugin-extensions-openwebif-mod_1.5.2-r0_mipsel.ipk\nSize: 6560598\nMD5Sum: 7511e5c1db0ae3707ada4904e1a120ab\nSHA256Sum: b32f5dbb985551bbec2700fd78433f9f5d3cff79ab2b099cb17817ed68cd3bbe"
     },
     "enigma2-plugin-extensions-opkg-tools-mod": {
       "version": "1.4.1-r0",

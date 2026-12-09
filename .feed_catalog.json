@@ -10,6 +10,11 @@
       "filename": "enigma2-plugin-extensions-epgexport-zec_1.5.1-r0_arm.ipk",
       "stanza": "Package: enigma2-plugin-extensions-epgexport-zec\nVersion: 1.5.1-r0\nDescription: EPGExport exports EPG data from Enigma2 receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-xml, python-compression, python-pkgutil\nRecommends: python-backports-lzma, python-lzma\nProvides: enigma2-plugin-extensions-epgexport\nReplaces: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod\nConflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed\nHomepage: https://github.com/leaskovski/EPGExport\nFilename: enigma2-plugin-extensions-epgexport-zec_1.5.1-r0_arm.ipk\nSize: 43228\nMD5Sum: 2f5420a9ef79b555096b670635b6755b\nSHA256Sum: 12e6487cfc3614b0e7c9e5434e33e28327df2a99251e5a8e0efdbbbce7630f60"
     },
+    "enigma2-plugin-extensions-openwebif-zec": {
+      "version": "1.5.2-r0",
+      "filename": "enigma2-plugin-extensions-openwebif-zec_1.5.2-r0_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-openwebif-zec\nVersion: 1.5.2-r0\nDescription: Control your receiver with a browser.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six\nRecommends: python-ipaddress, aio-grab\nProvides: enigma2-plugin-extensions-openwebif\nReplaces: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nConflicts: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nHomepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif\nFilename: enigma2-plugin-extensions-openwebif-zec_1.5.2-r0_arm.ipk\nSize: 5234070\nMD5Sum: 89b7d66879f35449362351dcfdd1b2fb\nSHA256Sum: fab05fafd618ebd1ffde5bd34a235bd1573ef5c0810b8e2e64507266b085cab9"
+    },
     "enigma2-plugin-extensions-smarttaskmaster-zec": {
       "version": "2.0.0-r0",
       "filename": "enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r0_arm.ipk",
@@ -31,6 +36,11 @@
       "version": "1.5.1-r0",
       "filename": "enigma2-plugin-extensions-epgexport-zec_1.5.1-r0_mipsel.ipk",
       "stanza": "Package: enigma2-plugin-extensions-epgexport-zec\nVersion: 1.5.1-r0\nDescription: EPGExport exports EPG data from Enigma2 receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-xml, python-compression, python-pkgutil\nRecommends: python-backports-lzma, python-lzma\nProvides: enigma2-plugin-extensions-epgexport\nReplaces: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod\nConflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed\nHomepage: https://github.com/leaskovski/EPGExport\nFilename: enigma2-plugin-extensions-epgexport-zec_1.5.1-r0_mipsel.ipk\nSize: 49218\nMD5Sum: 163334aebd3dfd8a0c73390b643fb44f\nSHA256Sum: e0485d9332e9c1f058b8880f5a690dabd17753f10eff1c63cf0d9851f90a6bd9"
+    },
+    "enigma2-plugin-extensions-openwebif-zec": {
+      "version": "1.5.2-r0",
+      "filename": "enigma2-plugin-extensions-openwebif-zec_1.5.2-r0_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-openwebif-zec\nVersion: 1.5.2-r0\nDescription: Control your receiver with a browser.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six\nRecommends: python-ipaddress, aio-grab\nProvides: enigma2-plugin-extensions-openwebif\nReplaces: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nConflicts: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nHomepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif\nFilename: enigma2-plugin-extensions-openwebif-zec_1.5.2-r0_mipsel.ipk\nSize: 6561890\nMD5Sum: 564ee46650365561240a6f246e2945c4\nSHA256Sum: 6c7c9aa4548db1115be8d9de5f4d6e6881e0cfee43b66a52ef7a074c6f74a023"
     },
     "enigma2-plugin-extensions-smarttaskmaster-zec": {
       "version": "2.0.0-r0",

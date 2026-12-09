@@ -1,3 +1,141 @@
+Package: enigma2-plugin-extensions-automatic-fullbackup-mod
+Version: 7.3.1-r1
+Description: Automatic full backup and manual flashing for Broadcom and ARM based receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2
+Recommends: ofgwrite, zip, bzip2, dosfstools, mtd-utils, mtd-utils-ubifs
+Provides: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup
+Replaces: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup
+Conflicts: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup
+Homepage: https://github.com/Dima73/automatic-full-backup
+Filename: enigma2-plugin-extensions-automatic-fullbackup-mod_7.3.1-r1_arm.ipk
+Size: 723910
+MD5Sum: a5eea113f0eb353fc1d5d4ecef96674b
+SHA256Sum: 54900a11958bf9070ab179cd74134aa891a997fc9902afdd25e2242f4ba0219b
+
+Package: enigma2-plugin-extensions-enhancedmoviecenter-mod
+Version: 4.0.1-r1
+Description: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-json, python-html
+Recommends: python-requests, python-imaging, python-mutagen
+Provides: enigma2-plugin-extensions-enhancedmoviecenter
+Replaces: enigma2-plugin-extensions-enhancedmoviecenter
+Conflicts: enigma2-plugin-extensions-enhancedmoviecenter
+Homepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter
+Filename: enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r1_arm.ipk
+Size: 667962
+MD5Sum: b3b755f594150a4cbfafd700370b8c19
+SHA256Sum: 7cb7dca556254ad82a76cba261414c13b2e9537479d488315c436e0b3a4db842
+
+Package: enigma2-plugin-extensions-epgexport-mod
+Version: 1.5.1-r1
+Description: EPGExport exports EPG data from Enigma2 receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-xml, python-compression, python-pkgutil
+Recommends: python-backports-lzma, python-lzma
+Provides: enigma2-plugin-extensions-epgexport
+Replaces: enigma2-plugin-extensions-epgexport
+Conflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed
+Homepage: https://github.com/leaskovski/EPGExport
+Filename: enigma2-plugin-extensions-epgexport-mod_1.5.1-r1_arm.ipk
+Size: 43228
+MD5Sum: 26929912a820dbb132c7e33c0ac45628
+SHA256Sum: 8b0c31c0f77c8f556d0039867cb2a1d593af2373217c6e504777675172f9b5b5
+
+Package: enigma2-plugin-extensions-epgrefresh-mod
+Version: 4.0.1-r1
+Description: Automatically refreshes EPG data in background or standby.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-sqlite3, python-xml, python-codecs
+Provides: enigma2-plugin-extensions-epgrefresh
+Replaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel
+Conflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel
+Homepage: https://github.com/opendreambox/enigma2-plugins
+Filename: enigma2-plugin-extensions-epgrefresh-mod_4.0.1-r1_arm.ipk
+Size: 55312
+MD5Sum: 037727350734d8b78befbbf66941e790
+SHA256Sum: fca9ec1ecc81fb5e5a9760904921574e2387c600fbef53feb788f4ec84bf69a5
+
+Package: enigma2-plugin-extensions-openwebif-mod
+Version: 1.5.2-r1
+Description: Control your receiver with a browser.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six
+Recommends: python-ipaddress, aio-grab
+Provides: enigma2-plugin-extensions-openwebif
+Replaces: enigma2-plugin-extensions-openwebif
+Conflicts: enigma2-plugin-extensions-openwebif
+Homepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif
+Filename: enigma2-plugin-extensions-openwebif-mod_1.5.2-r1_arm.ipk
+Size: 5234204
+MD5Sum: 05f730a667fd921aaccda42af414ccde
+SHA256Sum: 5262f2a64e4ce39e8cecaec3021ef704d701db7b65a66e4d790656194561e20e
+
+Package: enigma2-plugin-extensions-opkg-tools-mod
+Version: 1.4.1-r0
+Description: IPKG/OPKG Pack / Unpack Tools for Enigma2.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2
+Recommends: binutils
+Provides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools
+Replaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools
+Conflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools
+Homepage: https://github.com/E2OpenPlugins
+Filename: enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_arm.ipk
+Size: 314134
+MD5Sum: 3139fe665f2381d9d285380c0c935430
+SHA256Sum: 3733fd52c50a0e3b88fbb77717b72ff6401ac2d89102b9cc0cf3382c96346cf9
+
+Package: enigma2-plugin-extensions-smarttaskmaster-mod
+Version: 2.0.0-r1
+Description: Intelligent Automated System, Maintenance & Task Daemon.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-core, python-json, python-subprocess
+Provides: enigma2-plugin-extensions-smarttaskmaster
+Replaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-startuptostandby
+Conflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-startuptostandby
+Homepage: https://github.com/zenithenginecore
+Filename: enigma2-plugin-extensions-smarttaskmaster-mod_2.0.0-r1_arm.ipk
+Size: 66184
+MD5Sum: 29edd7765121059f8f9d14c751492b4f
+SHA256Sum: 1cebe27fd33e93588645689b4611431d16626c5cf11736d741a2742ffd3db982
+
 Package: enigma2-plugin-extensions-transmission-mod
 Version: 4.1.5-r1
 Description: Transmission 4.1.5 BitTorrent client (statically linked for Vu+ 4K ARMv7). Zero external library dependencies.
@@ -17,3 +155,42 @@ Filename: enigma2-plugin-extensions-transmission-mod_4.1.5-r1_arm.ipk
 Size: 4445382
 MD5Sum: ce78256bfd259217706ddc4513a24ad2
 SHA256Sum: 578d02bb9bfc6b0a073260d77364545dddd5aa47f912f520b99a76a55e553684
+
+Package: enigma2-plugin-skin-iflatfhd-mod
+Version: 7.1.1-r1
+Description: Full HD Skin for VTi images, powered by Nathanael and gordon55.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: vti-skins
+Depends: enigma2, enigma2-plugin-systemplugins-exteventinfohandler
+Recommends: enigma2-plugin-extensions-vweather3
+Provides: enigma2-plugin-skin-iflatfhd
+Replaces: enigma2-plugin-skin-iflatfhd
+Conflicts: enigma2-plugin-skin-iflatfhd
+Homepage: https://www.vuplus-support.org
+Filename: enigma2-plugin-skin-iflatfhd-mod_7.1.1-r1_arm.ipk
+Size: 7686986
+MD5Sum: 3a3ae4677e922b9589a5016cc225b08c
+SHA256Sum: e617960a259c0959839fd0b8aa3012aced1c550af683e47f681d21cb199f6285
+
+Package: enigma2-plugin-systemplugins-fastchannelchange-mod
+Version: 16.0.1-r1
+Description: Fast Channel Change (FCC) allows instant channel switching on Vu+ receivers with FBC tuners.
+Section: system
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: vti-systemplugins
+Depends: enigma2
+Provides: enigma2-plugin-systemplugins-fastchannelchange
+Replaces: enigma2-plugin-systemplugins-fastchannelchange
+Conflicts: enigma2-plugin-systemplugins-fastchannelchange
+Homepage: https://www.vuplus-support.org
+Filename: enigma2-plugin-systemplugins-fastchannelchange-mod_16.0.1-r1_arm.ipk
+Size: 25116
+MD5Sum: 22befcbdd5b39d4c336a66c82ee2632a
+SHA256Sum: 2f313330ae7f27dd7b9ea62e9e64ef25dfec3d72f069c2004832e629757303f9

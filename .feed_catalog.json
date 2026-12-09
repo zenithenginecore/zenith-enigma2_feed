@@ -10,6 +10,11 @@
       "filename": "enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_arm.ipk",
       "stanza": "Package: enigma2-plugin-extensions-opkg-tools-mod\nVersion: 1.4.1-r0\nDescription: IPKG/OPKG Pack / Unpack Tools for Enigma2.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: binutils\nProvides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nReplaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nConflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nHomepage: https://github.com/E2OpenPlugins\nFilename: enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_arm.ipk\nSize: 314134\nMD5Sum: 3139fe665f2381d9d285380c0c935430\nSHA256Sum: 3733fd52c50a0e3b88fbb77717b72ff6401ac2d89102b9cc0cf3382c96346cf9"
     },
+    "enigma2-plugin-extensions-transmission-mod": {
+      "version": "4.1.5-r0",
+      "filename": "enigma2-plugin-extensions-transmission-mod_4.1.5-r0_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-transmission-mod\nVersion: 4.1.5-r0\nDescription: Transmission 4.1.5 BitTorrent client (statically linked for Vu+ 4K ARMv7). Zero external library dependencies.\nSection: network\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: transmission\nDepends: enigma2\nProvides: enigma2-plugin-extensions-transmission, transmission, transmission-client\nReplaces: enigma2-plugin-extensions-transmission, transmission, transmission-client\nConflicts: enigma2-plugin-extensions-transmission, transmission, transmission-client\nHomepage: https://transmissionbt.com/\nSource: https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4.tar.xz\nFilename: enigma2-plugin-extensions-transmission-mod_4.1.5-r0_arm.ipk\nSize: 4445360\nMD5Sum: 3891676f5b0aa355668b5fc447cdd3ca\nSHA256Sum: 6bc8ab8aeaebec8d59e27e180874466f893d99b25cb64169f6369f5f55dadf24"
+    },
     "enigma2-plugin-systemplugins-fastchannelchange-mod": {
       "version": "16.0.1-r0",
       "filename": "enigma2-plugin-systemplugins-fastchannelchange-mod_16.0.1-r0_arm.ipk",
@@ -26,6 +31,11 @@
       "version": "1.4.1-r0",
       "filename": "enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_mipsel.ipk",
       "stanza": "Package: enigma2-plugin-extensions-opkg-tools-mod\nVersion: 1.4.1-r0\nDescription: IPKG/OPKG Pack / Unpack Tools for Enigma2.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: binutils\nProvides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nReplaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nConflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nHomepage: https://github.com/E2OpenPlugins\nFilename: enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_mipsel.ipk\nSize: 357314\nMD5Sum: 5215996bfa1e6abb2800d8ad3a6f9a35\nSHA256Sum: 2e9b5fe7df9ddc96a6245c4dbb573f1ea58c9793d1f9fe996c224206b42624db"
+    },
+    "enigma2-plugin-extensions-transmission-mod": {
+      "version": "4.1.5-r0",
+      "filename": "enigma2-plugin-extensions-transmission-mod_4.1.5-r0_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-transmission-mod\nVersion: 4.1.5-r0\nDescription: Transmission 4.1.5 BitTorrent client (statically linked for Vu+ 4K ARMv7). Zero external library dependencies.\nSection: network\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: transmission\nDepends: enigma2\nProvides: enigma2-plugin-extensions-transmission, transmission, transmission-client\nReplaces: enigma2-plugin-extensions-transmission, transmission, transmission-client\nConflicts: enigma2-plugin-extensions-transmission, transmission, transmission-client\nHomepage: https://transmissionbt.com/\nSource: https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4.tar.xz\nFilename: enigma2-plugin-extensions-transmission-mod_4.1.5-r0_mipsel.ipk\nSize: 14855538\nMD5Sum: 3c70c2d2773f04e0610ba07193c906c4\nSHA256Sum: 4598e1be55db9a1d587a16b896e56e6f4229cc4711c394de3113a9bc2341057b"
     },
     "enigma2-plugin-systemplugins-fastchannelchange-mod": {
       "version": "16.0.1-r0",

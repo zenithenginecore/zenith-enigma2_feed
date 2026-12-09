@@ -1,106 +1,16 @@
 {
   "arm": {
-    "enigma2-plugin-extensions-automatic-fullbackup-mod": {
-      "version": "7.3.1-r1",
-      "filename": "enigma2-plugin-extensions-automatic-fullbackup-mod_7.3.1-r1_arm.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-automatic-fullbackup-mod\nVersion: 7.3.1-r1\nDescription: Automatic full backup and manual flashing for Broadcom and ARM based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: ofgwrite, zip, bzip2, dosfstools, mtd-utils, mtd-utils-ubifs\nProvides: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nReplaces: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nConflicts: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nHomepage: https://github.com/Dima73/automatic-full-backup\nFilename: enigma2-plugin-extensions-automatic-fullbackup-mod_7.3.1-r1_arm.ipk\nSize: 723874\nMD5Sum: adf777b712d1b992b6cc2aab45d4b781\nSHA256Sum: bf3e86adc52d1584cf423b76b1042e57d49a06a0242de45e3d8198eef477297c"
-    },
-    "enigma2-plugin-extensions-enhancedmoviecenter-mod": {
-      "version": "4.0.1-r1",
-      "filename": "enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r1_arm.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-enhancedmoviecenter-mod\nVersion: 4.0.1-r1\nDescription: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-json, python-html\nRecommends: python-requests, python-imaging, python-mutagen\nProvides: enigma2-plugin-extensions-enhancedmoviecenter\nReplaces: enigma2-plugin-extensions-enhancedmoviecenter\nConflicts: enigma2-plugin-extensions-enhancedmoviecenter\nHomepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter\nFilename: enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r1_arm.ipk\nSize: 667920\nMD5Sum: 0392ed8b302a3c9772551ef6d5c5d6b6\nSHA256Sum: 1be716ff83ef6238e969b4ca5102258465fc360192c721f144fe315663d59540"
-    },
-    "enigma2-plugin-extensions-epgexport-mod": {
-      "version": "1.5.1-r1",
-      "filename": "enigma2-plugin-extensions-epgexport-mod_1.5.1-r1_arm.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-epgexport-mod\nVersion: 1.5.1-r1\nDescription: EPGExport exports EPG data from Enigma2 receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-xml, python-compression, python-pkgutil\nRecommends: python-backports-lzma, python-lzma\nProvides: enigma2-plugin-extensions-epgexport\nReplaces: enigma2-plugin-extensions-epgexport\nConflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed\nHomepage: https://github.com/leaskovski/EPGExport\nFilename: enigma2-plugin-extensions-epgexport-mod_1.5.1-r1_arm.ipk\nSize: 43234\nMD5Sum: 3da7e107473e7f866815dfa754310c54\nSHA256Sum: 0ba48e4a20289405f8439d00b58d40997adc0adf5962ed46c0a7d995d00b45fe"
-    },
-    "enigma2-plugin-extensions-epgrefresh-mod": {
-      "version": "4.0.1-r1",
-      "filename": "enigma2-plugin-extensions-epgrefresh-mod_4.0.1-r1_arm.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-epgrefresh-mod\nVersion: 4.0.1-r1\nDescription: Automatically refreshes EPG data in background or standby.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-sqlite3, python-xml, python-codecs\nProvides: enigma2-plugin-extensions-epgrefresh\nReplaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel\nConflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel\nHomepage: https://github.com/opendreambox/enigma2-plugins\nFilename: enigma2-plugin-extensions-epgrefresh-mod_4.0.1-r1_arm.ipk\nSize: 55310\nMD5Sum: b5610f0e6749cd012f5ab073ab0c1587\nSHA256Sum: b0ece6e1920c6824c6c6371339d798c4a9b07c383283cd55278b118c626ac025"
-    },
-    "enigma2-plugin-extensions-openwebif-mod": {
-      "version": "1.5.2-r1",
-      "filename": "enigma2-plugin-extensions-openwebif-mod_1.5.2-r1_arm.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-openwebif-mod\nVersion: 1.5.2-r1\nDescription: Control your receiver with a browser.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six\nRecommends: python-ipaddress, aio-grab\nProvides: enigma2-plugin-extensions-openwebif\nReplaces: enigma2-plugin-extensions-openwebif\nConflicts: enigma2-plugin-extensions-openwebif\nHomepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif\nFilename: enigma2-plugin-extensions-openwebif-mod_1.5.2-r1_arm.ipk\nSize: 5234286\nMD5Sum: 78256b38f04734141c1286608cc49e75\nSHA256Sum: eae83c611a1514627bbc56fcd4198f730c5ea93f8314aab50d96312ac81e2143"
-    },
     "enigma2-plugin-extensions-opkg-tools-mod": {
-      "version": "1.4.1-r1",
-      "filename": "enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r1_arm.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-opkg-tools-mod\nVersion: 1.4.1-r1\nDescription: IPKG/OPKG Pack / Unpack Tools for Enigma2.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: binutils\nProvides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nReplaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nConflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nHomepage: https://github.com/E2OpenPlugins\nFilename: enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r1_arm.ipk\nSize: 314128\nMD5Sum: 99577c4fe8657bb7e42a1e5da4c22d56\nSHA256Sum: 7470f60abb0f5b5977d9a2d05151fc094019b7d9e9493deaa72f409bd33e2d0a"
-    },
-    "enigma2-plugin-extensions-smarttaskmaster-mod": {
-      "version": "2.0.0-r1",
-      "filename": "enigma2-plugin-extensions-smarttaskmaster-mod_2.0.0-r1_arm.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-smarttaskmaster-mod\nVersion: 2.0.0-r1\nDescription: Intelligent Automated System, Maintenance & Task Daemon.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-core, python-json, python-subprocess\nProvides: enigma2-plugin-extensions-smarttaskmaster\nReplaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-startuptostandby\nConflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-startuptostandby\nHomepage: https://github.com/zenithenginecore\nFilename: enigma2-plugin-extensions-smarttaskmaster-mod_2.0.0-r1_arm.ipk\nSize: 66298\nMD5Sum: 651b3d4385e7f9e2ee90701f4aff7588\nSHA256Sum: 00922c4edc0a83538ec3852b400edef0075758e50dd2f5830d49a9dc8c33b9b6"
-    },
-    "enigma2-plugin-extensions-transmission-mod": {
-      "version": "4.1.5-r1",
-      "filename": "enigma2-plugin-extensions-transmission-mod_4.1.5-r1_arm.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-transmission-mod\nVersion: 4.1.5-r1\nDescription: Transmission 4.1.5 BitTorrent client (statically linked for Vu+ 4K ARMv7). Zero external library dependencies.\nSection: network\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: transmission\nDepends: enigma2\nProvides: enigma2-plugin-extensions-transmission, transmission, transmission-client\nReplaces: enigma2-plugin-extensions-transmission, transmission, transmission-client\nConflicts: enigma2-plugin-extensions-transmission, transmission, transmission-client\nHomepage: https://transmissionbt.com/\nSource: https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4.tar.xz\nFilename: enigma2-plugin-extensions-transmission-mod_4.1.5-r1_arm.ipk\nSize: 4445312\nMD5Sum: d606b580b886bfd181255fce04852d7f\nSHA256Sum: a412b59548a30f9535556cc1ab34ba64f825805609e98c90d8e51329fb9b72e1"
-    },
-    "enigma2-plugin-skin-iflatfhd-mod": {
-      "version": "7.1.1-r1",
-      "filename": "enigma2-plugin-skin-iflatfhd-mod_7.1.1-r1_arm.ipk",
-      "stanza": "Package: enigma2-plugin-skin-iflatfhd-mod\nVersion: 7.1.1-r1\nDescription: Full HD Skin for VTi images, powered by Nathanael and gordon55.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-skins\nDepends: enigma2, enigma2-plugin-systemplugins-exteventinfohandler\nRecommends: enigma2-plugin-extensions-vweather3\nProvides: enigma2-plugin-skin-iflatfhd\nReplaces: enigma2-plugin-skin-iflatfhd\nConflicts: enigma2-plugin-skin-iflatfhd\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-skin-iflatfhd-mod_7.1.1-r1_arm.ipk\nSize: 7688134\nMD5Sum: fcb9cdd0cb47c9e7da8a02a5a5533c9f\nSHA256Sum: bb2aa901b83cc9e24306e4fdda4f1f8dcab9b568c35dc1636bb40df57737348f"
-    },
-    "enigma2-plugin-systemplugins-fastchannelchange-mod": {
-      "version": "16.0.1-r1",
-      "filename": "enigma2-plugin-systemplugins-fastchannelchange-mod_16.0.1-r1_arm.ipk",
-      "stanza": "Package: enigma2-plugin-systemplugins-fastchannelchange-mod\nVersion: 16.0.1-r1\nDescription: Fast Channel Change (FCC) allows instant channel switching on Vu+ receivers with FBC tuners.\nSection: system\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-systemplugins\nDepends: enigma2\nProvides: enigma2-plugin-systemplugins-fastchannelchange\nReplaces: enigma2-plugin-systemplugins-fastchannelchange\nConflicts: enigma2-plugin-systemplugins-fastchannelchange\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-systemplugins-fastchannelchange-mod_16.0.1-r1_arm.ipk\nSize: 25132\nMD5Sum: d9ed405f1383ad3d796c619230c4eca2\nSHA256Sum: 4be9055ca16b9d4fed5e4f4a667a9e1d70a6d59d031554b73d39ea79199e9e4c"
+      "version": "1.4.1-r0",
+      "filename": "enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-opkg-tools-mod\nVersion: 1.4.1-r0\nDescription: IPKG/OPKG Pack / Unpack Tools for Enigma2.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: binutils\nProvides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nReplaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nConflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nHomepage: https://github.com/E2OpenPlugins\nFilename: enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_arm.ipk\nSize: 314134\nMD5Sum: 3139fe665f2381d9d285380c0c935430\nSHA256Sum: 3733fd52c50a0e3b88fbb77717b72ff6401ac2d89102b9cc0cf3382c96346cf9"
     }
   },
   "mipsel": {
-    "enigma2-plugin-extensions-automatic-fullbackup-mod": {
-      "version": "7.3.1-r1",
-      "filename": "enigma2-plugin-extensions-automatic-fullbackup-mod_7.3.1-r1_mipsel.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-automatic-fullbackup-mod\nVersion: 7.3.1-r1\nDescription: Automatic full backup and manual flashing for Broadcom and ARM based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: ofgwrite, zip, bzip2, dosfstools, mtd-utils, mtd-utils-ubifs\nProvides: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nReplaces: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nConflicts: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nHomepage: https://github.com/Dima73/automatic-full-backup\nFilename: enigma2-plugin-extensions-automatic-fullbackup-mod_7.3.1-r1_mipsel.ipk\nSize: 861002\nMD5Sum: 4dc496d5aeb26da96c67e971f857da58\nSHA256Sum: d8e3f42788388f1c1ea5061d2354ebae8f465ec34ae85b95c3b7df750d0cf9e1"
-    },
-    "enigma2-plugin-extensions-enhancedmoviecenter-mod": {
-      "version": "4.0.1-r1",
-      "filename": "enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r1_mipsel.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-enhancedmoviecenter-mod\nVersion: 4.0.1-r1\nDescription: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-json, python-html\nRecommends: python-requests, python-imaging, python-mutagen\nProvides: enigma2-plugin-extensions-enhancedmoviecenter\nReplaces: enigma2-plugin-extensions-enhancedmoviecenter\nConflicts: enigma2-plugin-extensions-enhancedmoviecenter\nHomepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter\nFilename: enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r1_mipsel.ipk\nSize: 1108420\nMD5Sum: 1a87a27b26e06ac37c2beefaedb0ce20\nSHA256Sum: 0aff682c28c02ec61d9f65d5d97bd489ad0d3650bd563c66011282e2438c78bb"
-    },
-    "enigma2-plugin-extensions-epgexport-mod": {
-      "version": "1.5.1-r1",
-      "filename": "enigma2-plugin-extensions-epgexport-mod_1.5.1-r1_mipsel.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-epgexport-mod\nVersion: 1.5.1-r1\nDescription: EPGExport exports EPG data from Enigma2 receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-xml, python-compression, python-pkgutil\nRecommends: python-backports-lzma, python-lzma\nProvides: enigma2-plugin-extensions-epgexport\nReplaces: enigma2-plugin-extensions-epgexport\nConflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed\nHomepage: https://github.com/leaskovski/EPGExport\nFilename: enigma2-plugin-extensions-epgexport-mod_1.5.1-r1_mipsel.ipk\nSize: 49214\nMD5Sum: 83b237514b533a92d5e1cc5b88f70acf\nSHA256Sum: a339dfcf21dfa9cf0b2c6659ca7e4f448641a42bd074ffbbb71f59ffa9c39fcb"
-    },
-    "enigma2-plugin-extensions-epgrefresh-mod": {
-      "version": "4.0.1-r1",
-      "filename": "enigma2-plugin-extensions-epgrefresh-mod_4.0.1-r1_mipsel.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-epgrefresh-mod\nVersion: 4.0.1-r1\nDescription: Automatically refreshes EPG data in background or standby.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-sqlite3, python-xml, python-codecs\nProvides: enigma2-plugin-extensions-epgrefresh\nReplaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel\nConflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-buyukbangpanel\nHomepage: https://github.com/opendreambox/enigma2-plugins\nFilename: enigma2-plugin-extensions-epgrefresh-mod_4.0.1-r1_mipsel.ipk\nSize: 64342\nMD5Sum: 31c0a4249a9894f3f81dbae1c13e1296\nSHA256Sum: 4629e1b563d467cafa64bdb7d9e0e6b6cbf07a756e7105e3afeca6d2caa76817"
-    },
-    "enigma2-plugin-extensions-openwebif-mod": {
-      "version": "1.5.2-r1",
-      "filename": "enigma2-plugin-extensions-openwebif-mod_1.5.2-r1_mipsel.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-openwebif-mod\nVersion: 1.5.2-r1\nDescription: Control your receiver with a browser.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six\nRecommends: python-ipaddress, aio-grab\nProvides: enigma2-plugin-extensions-openwebif\nReplaces: enigma2-plugin-extensions-openwebif\nConflicts: enigma2-plugin-extensions-openwebif\nHomepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif\nFilename: enigma2-plugin-extensions-openwebif-mod_1.5.2-r1_mipsel.ipk\nSize: 6560500\nMD5Sum: b17b9bd7350014c41c464320597a60d5\nSHA256Sum: c9319dc022757f0cacb52e53ab7f054dcd4a5c16bd96d183c0bfd477ed40df54"
-    },
     "enigma2-plugin-extensions-opkg-tools-mod": {
-      "version": "1.4.1-r1",
-      "filename": "enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r1_mipsel.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-opkg-tools-mod\nVersion: 1.4.1-r1\nDescription: IPKG/OPKG Pack / Unpack Tools for Enigma2.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: binutils\nProvides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nReplaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nConflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nHomepage: https://github.com/E2OpenPlugins\nFilename: enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r1_mipsel.ipk\nSize: 357312\nMD5Sum: 31a3ce3c4db39b3fb7e5e8b5aea4bca6\nSHA256Sum: b2a45d35fd591d1904483a36bb2e6384ca59bffe13afaef1f8b93a421f217c90"
-    },
-    "enigma2-plugin-extensions-smarttaskmaster-mod": {
-      "version": "2.0.0-r1",
-      "filename": "enigma2-plugin-extensions-smarttaskmaster-mod_2.0.0-r1_mipsel.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-smarttaskmaster-mod\nVersion: 2.0.0-r1\nDescription: Intelligent Automated System, Maintenance & Task Daemon.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-core, python-json, python-subprocess\nProvides: enigma2-plugin-extensions-smarttaskmaster\nReplaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-startuptostandby\nConflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-startuptostandby\nHomepage: https://github.com/zenithenginecore\nFilename: enigma2-plugin-extensions-smarttaskmaster-mod_2.0.0-r1_mipsel.ipk\nSize: 77378\nMD5Sum: 3fa39180671322ccdde3ca7ce8bdab38\nSHA256Sum: fd75d5a691e3af950428f1b5653154d6bf8d0957eaed4504e2806eb80f1b434f"
-    },
-    "enigma2-plugin-extensions-transmission-mod": {
-      "version": "4.1.5-r1",
-      "filename": "enigma2-plugin-extensions-transmission-mod_4.1.5-r1_mipsel.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-transmission-mod\nVersion: 4.1.5-r1\nDescription: Transmission 4.1.5 BitTorrent client (statically linked for Vu+ 4K ARMv7). Zero external library dependencies.\nSection: network\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: transmission\nDepends: enigma2\nProvides: enigma2-plugin-extensions-transmission, transmission, transmission-client\nReplaces: enigma2-plugin-extensions-transmission, transmission, transmission-client\nConflicts: enigma2-plugin-extensions-transmission, transmission, transmission-client\nHomepage: https://transmissionbt.com/\nSource: https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4.tar.xz\nFilename: enigma2-plugin-extensions-transmission-mod_4.1.5-r1_mipsel.ipk\nSize: 14855606\nMD5Sum: 2fc80df936697b5c6331879617029d15\nSHA256Sum: 538a8b1bdeb8de3445cd315dd5f169367fae811a5543796a9013441a159174a5"
-    },
-    "enigma2-plugin-skin-iflatfhd-mod": {
-      "version": "7.1.1-r1",
-      "filename": "enigma2-plugin-skin-iflatfhd-mod_7.1.1-r1_mipsel.ipk",
-      "stanza": "Package: enigma2-plugin-skin-iflatfhd-mod\nVersion: 7.1.1-r1\nDescription: Full HD Skin for VTi images, powered by Nathanael and gordon55.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-skins\nDepends: enigma2, enigma2-plugin-systemplugins-exteventinfohandler\nRecommends: enigma2-plugin-extensions-vweather3\nProvides: enigma2-plugin-skin-iflatfhd\nReplaces: enigma2-plugin-skin-iflatfhd\nConflicts: enigma2-plugin-skin-iflatfhd\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-skin-iflatfhd-mod_7.1.1-r1_mipsel.ipk\nSize: 8175984\nMD5Sum: 8a0f239cdcd91d8e162acbdbff50bea9\nSHA256Sum: 0b4de41d2ffdce3d6248f0582f452fb5732eb4341a15951792573c83d0299558"
-    },
-    "enigma2-plugin-systemplugins-fastchannelchange-mod": {
-      "version": "16.0.1-r1",
-      "filename": "enigma2-plugin-systemplugins-fastchannelchange-mod_16.0.1-r1_mipsel.ipk",
-      "stanza": "Package: enigma2-plugin-systemplugins-fastchannelchange-mod\nVersion: 16.0.1-r1\nDescription: Fast Channel Change (FCC) allows instant channel switching on Vu+ receivers with FBC tuners.\nSection: system\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-systemplugins\nDepends: enigma2\nProvides: enigma2-plugin-systemplugins-fastchannelchange\nReplaces: enigma2-plugin-systemplugins-fastchannelchange\nConflicts: enigma2-plugin-systemplugins-fastchannelchange\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-systemplugins-fastchannelchange-mod_16.0.1-r1_mipsel.ipk\nSize: 27036\nMD5Sum: d3f483bb694db6c18e504a693f48e498\nSHA256Sum: d5acf0559c960da6a9ddedf79fcb04fb6410463f2cc080d35598ab32d902ee82"
+      "version": "1.4.1-r0",
+      "filename": "enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-opkg-tools-mod\nVersion: 1.4.1-r0\nDescription: IPKG/OPKG Pack / Unpack Tools for Enigma2.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: binutils\nProvides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nReplaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nConflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nHomepage: https://github.com/E2OpenPlugins\nFilename: enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_mipsel.ipk\nSize: 357314\nMD5Sum: 5215996bfa1e6abb2800d8ad3a6f9a35\nSHA256Sum: 2e9b5fe7df9ddc96a6245c4dbb573f1ea58c9793d1f9fe996c224206b42624db"
     }
   }
 }

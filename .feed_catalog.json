@@ -10,6 +10,11 @@
       "filename": "enigma2-plugin-extensions-epgexport-zec_1.5.1-r0_arm.ipk",
       "stanza": "Package: enigma2-plugin-extensions-epgexport-zec\nVersion: 1.5.1-r0\nDescription: EPGExport exports EPG data from Enigma2 receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-xml, python-compression, python-pkgutil\nRecommends: python-backports-lzma, python-lzma\nProvides: enigma2-plugin-extensions-epgexport\nReplaces: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod\nConflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed\nHomepage: https://github.com/leaskovski/EPGExport\nFilename: enigma2-plugin-extensions-epgexport-zec_1.5.1-r0_arm.ipk\nSize: 43228\nMD5Sum: 2f5420a9ef79b555096b670635b6755b\nSHA256Sum: 12e6487cfc3614b0e7c9e5434e33e28327df2a99251e5a8e0efdbbbce7630f60"
     },
+    "enigma2-plugin-extensions-smarttaskmaster-zec": {
+      "version": "2.0.0-r0",
+      "filename": "enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r0_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-smarttaskmaster-zec\nVersion: 2.0.0-r0\nDescription: Intelligent Automated System, Maintenance & Task Daemon.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-core, python-json, python-subprocess\nProvides: enigma2-plugin-extensions-smarttaskmaster\nReplaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nConflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nHomepage: https://github.com/zenithenginecore\nFilename: enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r0_arm.ipk\nSize: 66188\nMD5Sum: ebe4a5eb3257d657179a2a63ea40cc4a\nSHA256Sum: 7b3a21dec5b937d3a8206d18df5e56e2cefde52139380a77a2dd41ee854c0d3d"
+    },
     "enigma2-plugin-systemplugins-fastchannelchange-zec": {
       "version": "16.0.1-r0",
       "filename": "enigma2-plugin-systemplugins-fastchannelchange-zec_16.0.1-r0_arm.ipk",
@@ -26,6 +31,11 @@
       "version": "1.5.1-r0",
       "filename": "enigma2-plugin-extensions-epgexport-zec_1.5.1-r0_mipsel.ipk",
       "stanza": "Package: enigma2-plugin-extensions-epgexport-zec\nVersion: 1.5.1-r0\nDescription: EPGExport exports EPG data from Enigma2 receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-xml, python-compression, python-pkgutil\nRecommends: python-backports-lzma, python-lzma\nProvides: enigma2-plugin-extensions-epgexport\nReplaces: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod\nConflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed\nHomepage: https://github.com/leaskovski/EPGExport\nFilename: enigma2-plugin-extensions-epgexport-zec_1.5.1-r0_mipsel.ipk\nSize: 49218\nMD5Sum: 163334aebd3dfd8a0c73390b643fb44f\nSHA256Sum: e0485d9332e9c1f058b8880f5a690dabd17753f10eff1c63cf0d9851f90a6bd9"
+    },
+    "enigma2-plugin-extensions-smarttaskmaster-zec": {
+      "version": "2.0.0-r0",
+      "filename": "enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r0_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-smarttaskmaster-zec\nVersion: 2.0.0-r0\nDescription: Intelligent Automated System, Maintenance & Task Daemon.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-core, python-json, python-subprocess\nProvides: enigma2-plugin-extensions-smarttaskmaster\nReplaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nConflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nHomepage: https://github.com/zenithenginecore\nFilename: enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r0_mipsel.ipk\nSize: 77110\nMD5Sum: a23d6fdde205675b5eb6004d65c834a4\nSHA256Sum: e09954b66b4f514ab660ea658d0d1e995d5cf7b21f49303b48760b9b61faa53a"
     },
     "enigma2-plugin-systemplugins-fastchannelchange-zec": {
       "version": "16.0.1-r0",

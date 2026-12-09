@@ -1,5 +1,10 @@
 {
   "arm": {
+    "enigma2-plugin-extensions-enhancedmoviecenter-zec": {
+      "version": "4.0.1-r2",
+      "filename": "enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r2_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-enhancedmoviecenter-zec\nVersion: 4.0.1-r2\nDescription: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-json, python-html\nRecommends: python-requests, python-imaging, python-mutagen\nProvides: enigma2-plugin-extensions-enhancedmoviecenter\nReplaces: enigma2-plugin-extensions-enhancedmoviecenter, enigma2-plugin-extensions-enhancedmoviecenter-mod\nConflicts: enigma2-plugin-extensions-enhancedmoviecenter, enigma2-plugin-extensions-enhancedmoviecenter-mod\nHomepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter\nFilename: enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r2_arm.ipk\nSize: 664558\nMD5Sum: 4e555ff15b31ced301d7264bb6b91414\nSHA256Sum: 5a8e373a511186219408bdfef241d68959b5fbf82e6679f3183666e7f622eaa7"
+    },
     "enigma2-plugin-extensions-epgexport-zec": {
       "version": "1.5.1-r2",
       "filename": "enigma2-plugin-extensions-epgexport-zec_1.5.1-r2_arm.ipk",
@@ -37,6 +42,11 @@
     }
   },
   "mipsel": {
+    "enigma2-plugin-extensions-enhancedmoviecenter-zec": {
+      "version": "4.0.1-r2",
+      "filename": "enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r2_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-enhancedmoviecenter-zec\nVersion: 4.0.1-r2\nDescription: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-json, python-html\nRecommends: python-requests, python-imaging, python-mutagen\nProvides: enigma2-plugin-extensions-enhancedmoviecenter\nReplaces: enigma2-plugin-extensions-enhancedmoviecenter, enigma2-plugin-extensions-enhancedmoviecenter-mod\nConflicts: enigma2-plugin-extensions-enhancedmoviecenter, enigma2-plugin-extensions-enhancedmoviecenter-mod\nHomepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter\nFilename: enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r2_mipsel.ipk\nSize: 1109296\nMD5Sum: 3bc92529b7989f259aae3d1f807dc6fe\nSHA256Sum: 86fc25d30a17675a4fe0f1970f71ffa9d7c1b33f2512327349002d4e8c0848b4"
+    },
     "enigma2-plugin-extensions-epgexport-zec": {
       "version": "1.5.1-r2",
       "filename": "enigma2-plugin-extensions-epgexport-zec_1.5.1-r2_mipsel.ipk",

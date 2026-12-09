@@ -1,12 +1,12 @@
 {
-    "enigma2-plugin-extensions-automatic-fullbackup-mod":  false,
-    "enigma2-plugin-extensions-enhancedmoviecenter-mod":  false,
-    "enigma2-plugin-extensions-epgexport-mod":  false,
-    "enigma2-plugin-extensions-epgrefresh-mod":  false,
-    "enigma2-plugin-extensions-openwebif-mod":  false,
-    "enigma2-plugin-extensions-opkg-tools-mod":  false,
-    "enigma2-plugin-extensions-smarttaskmaster-mod":  false,
-    "enigma2-plugin-extensions-transmission-mod":  true,
-    "enigma2-plugin-skin-iflatfhd-mod":  false,
-    "enigma2-plugin-systemplugins-fastchannelchange-mod":  false
+  "enigma2-plugin-extensions-automatic-fullbackup-mod": false,
+  "enigma2-plugin-extensions-enhancedmoviecenter-mod": false,
+  "enigma2-plugin-extensions-epgexport-mod": false,
+  "enigma2-plugin-extensions-epgrefresh-mod": false,
+  "enigma2-plugin-extensions-openwebif-mod": false,
+  "enigma2-plugin-extensions-opkg-tools-mod": false,
+  "enigma2-plugin-extensions-smarttaskmaster-mod": false,
+  "enigma2-plugin-extensions-transmission-mod": true,
+  "enigma2-plugin-skin-iflatfhd-mod": false,
+  "enigma2-plugin-systemplugins-fastchannelchange-mod": false
 }

@@ -78,7 +78,7 @@ MD5Sum: 560db6001b10db701171bc31827bb333
 SHA256Sum: 3a58ca82494f8ef141df02e194407e94d6574cc302a120aa3754b709bfbed3f4
 
 Package: enigma2-plugin-extensions-openwebif-zec
-Version: 1.5.2-r0
+Version: 1.5.2-r1
 Description: Control your receiver with a browser.
 Section: extra
 Priority: optional
@@ -92,10 +92,10 @@ Provides: enigma2-plugin-extensions-openwebif
 Replaces: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod
 Conflicts: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod
 Homepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif
-Filename: enigma2-plugin-extensions-openwebif-zec_1.5.2-r0_arm.ipk
-Size: 5234070
-MD5Sum: 89b7d66879f35449362351dcfdd1b2fb
-SHA256Sum: fab05fafd618ebd1ffde5bd34a235bd1573ef5c0810b8e2e64507266b085cab9
+Filename: enigma2-plugin-extensions-openwebif-zec_1.5.2-r1_arm.ipk
+Size: 5226466
+MD5Sum: c844a2445c0cd58a25115f290f7411ac
+SHA256Sum: 0fc1616a13008e54e2be0a35bf87f0ca3e71f16abda83245b7cf33e142a6b065
 
 Package: enigma2-plugin-extensions-opkg-tools-zec
 Version: 1.4.1-r0

@@ -10,6 +10,11 @@
       "filename": "enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r0_arm.ipk",
       "stanza": "Package: enigma2-plugin-extensions-enhancedmoviecenter-mod\nVersion: 4.0.1-r0\nDescription: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-json, python-html\nRecommends: python-requests, python-imaging, python-mutagen\nProvides: enigma2-plugin-extensions-enhancedmoviecenter\nReplaces: enigma2-plugin-extensions-enhancedmoviecenter\nConflicts: enigma2-plugin-extensions-enhancedmoviecenter\nHomepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter\nFilename: enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r0_arm.ipk\nSize: 667896\nMD5Sum: b0e12b84080fb95b5b087f98332bd22f\nSHA256Sum: fecfb0a4d45a37e70c9f87cf3e596f53e1c54b558e9e666bef1310d44228ff54"
     },
+    "enigma2-plugin-extensions-epgexport-mod": {
+      "version": "1.5.1-r0",
+      "filename": "enigma2-plugin-extensions-epgexport-mod_1.5.1-r0_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-epgexport-mod\nVersion: 1.5.1-r0\nDescription: EPGExport exports EPG data from Enigma2 receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-xml, python-compression, python-pkgutil\nRecommends: python-backports-lzma, python-lzma\nProvides: enigma2-plugin-extensions-epgexport\nReplaces: enigma2-plugin-extensions-epgexport\nConflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed\nHomepage: https://github.com/leaskovski/EPGExport\nFilename: enigma2-plugin-extensions-epgexport-mod_1.5.1-r0_arm.ipk\nSize: 43486\nMD5Sum: 3d69d4968dac1f18c6ffef73419b086c\nSHA256Sum: 91c1474cd726e298b72f8b80e90238a038f1428e8f02a20eb7fd020162a25d5a"
+    },
     "enigma2-plugin-extensions-epgrefresh-mod": {
       "version": "4.0.1-r0",
       "filename": "enigma2-plugin-extensions-epgrefresh-mod_4.0.1-r0_arm.ipk",
@@ -51,6 +56,11 @@
       "version": "4.0.1-r0",
       "filename": "enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r0_mipsel.ipk",
       "stanza": "Package: enigma2-plugin-extensions-enhancedmoviecenter-mod\nVersion: 4.0.1-r0\nDescription: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-json, python-html\nRecommends: python-requests, python-imaging, python-mutagen\nProvides: enigma2-plugin-extensions-enhancedmoviecenter\nReplaces: enigma2-plugin-extensions-enhancedmoviecenter\nConflicts: enigma2-plugin-extensions-enhancedmoviecenter\nHomepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter\nFilename: enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r0_mipsel.ipk\nSize: 1108382\nMD5Sum: 13dce4d0b04b7771f7529b330c14612c\nSHA256Sum: 9bb95a4b67bc66dc58b313a8f7b80f83ac3597d6fec62bcf758325aed292a667"
+    },
+    "enigma2-plugin-extensions-epgexport-mod": {
+      "version": "1.5.1-r0",
+      "filename": "enigma2-plugin-extensions-epgexport-mod_1.5.1-r0_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-epgexport-mod\nVersion: 1.5.1-r0\nDescription: EPGExport exports EPG data from Enigma2 receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-xml, python-compression, python-pkgutil\nRecommends: python-backports-lzma, python-lzma\nProvides: enigma2-plugin-extensions-epgexport\nReplaces: enigma2-plugin-extensions-epgexport\nConflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed\nHomepage: https://github.com/leaskovski/EPGExport\nFilename: enigma2-plugin-extensions-epgexport-mod_1.5.1-r0_mipsel.ipk\nSize: 48946\nMD5Sum: c9d7b0be06439f8db542b2260780b261\nSHA256Sum: 6a66b87263aeea38e821d970cf476e1ed0578f2918b593596c71bfc85fd1014d"
     },
     "enigma2-plugin-extensions-epgrefresh-mod": {
       "version": "4.0.1-r0",

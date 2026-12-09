@@ -24,6 +24,11 @@
       "version": "7.1.1-r2",
       "filename": "enigma2-plugin-skin-iflatfhd-zec_7.1.1-r2_arm.ipk",
       "stanza": "Package: enigma2-plugin-skin-iflatfhd-zec\nVersion: 7.1.1-r2\nDescription: Full HD Skin for VTi images, powered by Nathanael and gordon55.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-skins\nDepends: enigma2, enigma2-plugin-systemplugins-exteventinfohandler\nRecommends: enigma2-plugin-extensions-vweather3\nProvides: enigma2-plugin-skin-iflatfhd\nReplaces: enigma2-plugin-skin-iflatfhd,enigma2-plugin-skin-iflatfhd-mod\nConflicts: enigma2-plugin-skin-iflatfhd,enigma2-plugin-skin-iflatfhd-mod\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-skin-iflatfhd-zec_7.1.1-r2_arm.ipk\nSize: 7687066\nMD5Sum: 2d82d0edc2afeac0fb0932b0de86df2e\nSHA256Sum: a7b0755dd379c2bb9f7ac7dc671400b2f91fabe2b64eaa591db1e3b08aa2d438"
+    },
+    "enigma2-plugin-systemplugins-fastchannelchange-zec": {
+      "version": "16.0.1-r2",
+      "filename": "enigma2-plugin-systemplugins-fastchannelchange-zec_16.0.1-r2_arm.ipk",
+      "stanza": "Package: enigma2-plugin-systemplugins-fastchannelchange-zec\nVersion: 16.0.1-r2\nDescription: Fast Channel Change (FCC) allows instant channel switching on Vu+ receivers with FBC tuners.\nSection: system\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-systemplugins\nDepends: enigma2\nProvides: enigma2-plugin-systemplugins-fastchannelchange\nReplaces: enigma2-plugin-systemplugins-fastchannelchange, enigma2-plugin-systemplugins-fastchannelchange-mod\nConflicts: enigma2-plugin-systemplugins-fastchannelchange, enigma2-plugin-systemplugins-fastchannelchange-mod\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-systemplugins-fastchannelchange-zec_16.0.1-r2_arm.ipk\nSize: 25204\nMD5Sum: 6758313d615a32d8bb0c430183742566\nSHA256Sum: 79403c6b28f358a1ab1bd93f3bb9fd1748a1c4c26522ed3dcec3ddcd0a7c5d92"
     }
   },
   "mipsel": {
@@ -51,6 +56,11 @@
       "version": "7.1.1-r2",
       "filename": "enigma2-plugin-skin-iflatfhd-zec_7.1.1-r2_mipsel.ipk",
       "stanza": "Package: enigma2-plugin-skin-iflatfhd-zec\nVersion: 7.1.1-r2\nDescription: Full HD Skin for VTi images, powered by Nathanael and gordon55.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-skins\nDepends: enigma2, enigma2-plugin-systemplugins-exteventinfohandler\nRecommends: enigma2-plugin-extensions-vweather3\nProvides: enigma2-plugin-skin-iflatfhd\nReplaces: enigma2-plugin-skin-iflatfhd,enigma2-plugin-skin-iflatfhd-mod\nConflicts: enigma2-plugin-skin-iflatfhd,enigma2-plugin-skin-iflatfhd-mod\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-skin-iflatfhd-zec_7.1.1-r2_mipsel.ipk\nSize: 8175960\nMD5Sum: 29ddc96ff9dd2806df7e0335a9ec7abf\nSHA256Sum: 61169847f69ab1a2f991da4a7c572ab2fc927568a670d6f343c244f1fbc557c9"
+    },
+    "enigma2-plugin-systemplugins-fastchannelchange-zec": {
+      "version": "16.0.1-r2",
+      "filename": "enigma2-plugin-systemplugins-fastchannelchange-zec_16.0.1-r2_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-systemplugins-fastchannelchange-zec\nVersion: 16.0.1-r2\nDescription: Fast Channel Change (FCC) allows instant channel switching on Vu+ receivers with FBC tuners.\nSection: system\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-systemplugins\nDepends: enigma2\nProvides: enigma2-plugin-systemplugins-fastchannelchange\nReplaces: enigma2-plugin-systemplugins-fastchannelchange, enigma2-plugin-systemplugins-fastchannelchange-mod\nConflicts: enigma2-plugin-systemplugins-fastchannelchange, enigma2-plugin-systemplugins-fastchannelchange-mod\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-systemplugins-fastchannelchange-zec_16.0.1-r2_mipsel.ipk\nSize: 27044\nMD5Sum: 7a084415e43db38afab9f888bad1ca60\nSHA256Sum: 728a24cbfe44a159ba2ab761b750aadbb9bee838f67b6529ec0e5b4563410b91"
     }
   }
 }

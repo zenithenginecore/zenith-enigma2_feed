@@ -1,12 +1,12 @@
 {
-  "enigma2-plugin-extensions-automatic-fullbackup-zec": false,
-  "enigma2-plugin-extensions-enhancedmoviecenter-zec": false,
-  "enigma2-plugin-extensions-epgexport-zec": false,
-  "enigma2-plugin-extensions-epgrefresh-zec": false,
-  "enigma2-plugin-extensions-openwebif-zec": false,
-  "enigma2-plugin-extensions-opkg-tools-zec": false,
-  "enigma2-plugin-extensions-smarttaskmaster-zec": false,
-  "enigma2-plugin-extensions-transmission-zec": false,
-  "enigma2-plugin-skin-iflatfhd-zec": false,
-  "enigma2-plugin-systemplugins-fastchannelchange-zec": false
+    "enigma2-plugin-extensions-automatic-fullbackup-zec":  true,
+    "enigma2-plugin-extensions-enhancedmoviecenter-zec":  true,
+    "enigma2-plugin-extensions-epgexport-zec":  true,
+    "enigma2-plugin-extensions-epgrefresh-zec":  true,
+    "enigma2-plugin-extensions-openwebif-zec":  true,
+    "enigma2-plugin-extensions-opkg-tools-zec":  true,
+    "enigma2-plugin-extensions-smarttaskmaster-zec":  true,
+    "enigma2-plugin-extensions-transmission-zec":  true,
+    "enigma2-plugin-skin-iflatfhd-zec":  true,
+    "enigma2-plugin-systemplugins-fastchannelchange-zec":  true
 }

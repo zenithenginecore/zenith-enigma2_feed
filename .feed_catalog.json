@@ -1,5 +1,10 @@
 {
   "arm": {
+    "enigma2-plugin-extensions-enhancedmoviecenter-mod": {
+      "version": "4.0.1-r0",
+      "filename": "enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r0_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-enhancedmoviecenter-mod\nVersion: 4.0.1-r0\nDescription: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-json, python-html\nRecommends: python-requests, python-imaging, python-mutagen\nProvides: enigma2-plugin-extensions-enhancedmoviecenter\nReplaces: enigma2-plugin-extensions-enhancedmoviecenter\nConflicts: enigma2-plugin-extensions-enhancedmoviecenter\nHomepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter\nFilename: enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r0_arm.ipk\nSize: 667896\nMD5Sum: b0e12b84080fb95b5b087f98332bd22f\nSHA256Sum: fecfb0a4d45a37e70c9f87cf3e596f53e1c54b558e9e666bef1310d44228ff54"
+    },
     "enigma2-plugin-extensions-opkg-tools-mod": {
       "version": "1.4.1-r0",
       "filename": "enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_arm.ipk",
@@ -12,6 +17,11 @@
     }
   },
   "mipsel": {
+    "enigma2-plugin-extensions-enhancedmoviecenter-mod": {
+      "version": "4.0.1-r0",
+      "filename": "enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r0_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-enhancedmoviecenter-mod\nVersion: 4.0.1-r0\nDescription: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-json, python-html\nRecommends: python-requests, python-imaging, python-mutagen\nProvides: enigma2-plugin-extensions-enhancedmoviecenter\nReplaces: enigma2-plugin-extensions-enhancedmoviecenter\nConflicts: enigma2-plugin-extensions-enhancedmoviecenter\nHomepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter\nFilename: enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r0_mipsel.ipk\nSize: 1108382\nMD5Sum: 13dce4d0b04b7771f7529b330c14612c\nSHA256Sum: 9bb95a4b67bc66dc58b313a8f7b80f83ac3597d6fec62bcf758325aed292a667"
+    },
     "enigma2-plugin-extensions-opkg-tools-mod": {
       "version": "1.4.1-r0",
       "filename": "enigma2-plugin-extensions-opkg-tools-mod_1.4.1-r0_mipsel.ipk",

@@ -1,5 +1,10 @@
 {
   "arm": {
+    "enigma2-plugin-extensions-automatic-fullbackup-zec": {
+      "version": "7.3.1-r2",
+      "filename": "enigma2-plugin-extensions-automatic-fullbackup-zec_7.3.1-r2_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-automatic-fullbackup-zec\nVersion: 7.3.1-r2\nDescription: Automatic full backup and manual flashing for Broadcom and ARM based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: ofgwrite, zip, bzip2, dosfstools, mtd-utils, mtd-utils-ubifs\nProvides: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nReplaces: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-automatic-fullbackup-mod, 1enigma2-plugin-extensions-fullbackup\nConflicts: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-automatic-fullbackup-mod, enigma2-plugin-extensions-fullbackup\nHomepage: https://github.com/Dima73/automatic-full-backup\nFilename: enigma2-plugin-extensions-automatic-fullbackup-zec_7.3.1-r2_arm.ipk\nSize: 723930\nMD5Sum: 9f2b9b814329e24a0a4a6e4535bad39f\nSHA256Sum: e23e1812f97eef2b4def699f8e70de4f4164b48fbc18b8ed5f0fc6ed81d5c2d4"
+    },
     "enigma2-plugin-extensions-enhancedmoviecenter-zec": {
       "version": "4.0.1-r2",
       "filename": "enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r2_arm.ipk",
@@ -42,6 +47,11 @@
     }
   },
   "mipsel": {
+    "enigma2-plugin-extensions-automatic-fullbackup-zec": {
+      "version": "7.3.1-r2",
+      "filename": "enigma2-plugin-extensions-automatic-fullbackup-zec_7.3.1-r2_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-automatic-fullbackup-zec\nVersion: 7.3.1-r2\nDescription: Automatic full backup and manual flashing for Broadcom and ARM based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: ofgwrite, zip, bzip2, dosfstools, mtd-utils, mtd-utils-ubifs\nProvides: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nReplaces: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-automatic-fullbackup-mod, 1enigma2-plugin-extensions-fullbackup\nConflicts: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-automatic-fullbackup-mod, enigma2-plugin-extensions-fullbackup\nHomepage: https://github.com/Dima73/automatic-full-backup\nFilename: enigma2-plugin-extensions-automatic-fullbackup-zec_7.3.1-r2_mipsel.ipk\nSize: 862242\nMD5Sum: 481c90878fca80c31a89bdf5a2d2eb5b\nSHA256Sum: 0656f3561cb2b669cec9758db9d5f9f66a82262ce78181cfd2ef44122db0a34c"
+    },
     "enigma2-plugin-extensions-enhancedmoviecenter-zec": {
       "version": "4.0.1-r2",
       "filename": "enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r2_mipsel.ipk",

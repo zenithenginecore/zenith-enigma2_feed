@@ -1,5 +1,5 @@
 Package: enigma2-plugin-extensions-automatic-fullbackup-zec
-Version: 7.3.1-r0
+Version: 7.3.1-r1
 Description: Automatic full backup and manual flashing for Broadcom and ARM based receivers.
 Section: extra
 Priority: optional
@@ -13,10 +13,10 @@ Provides: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensi
 Replaces: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-automatic-fullbackup-mod, 1enigma2-plugin-extensions-fullbackup
 Conflicts: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-automatic-fullbackup-mod, enigma2-plugin-extensions-fullbackup
 Homepage: https://github.com/Dima73/automatic-full-backup
-Filename: enigma2-plugin-extensions-automatic-fullbackup-zec_7.3.1-r0_arm.ipk
-Size: 723920
-MD5Sum: 418e9fa6abd9a85cfe258f9e882cb146
-SHA256Sum: 7f4ce3db24774ef4111251578a1603118fddeffdc1fdf1c477764e1760677f09
+Filename: enigma2-plugin-extensions-automatic-fullbackup-zec_7.3.1-r1_arm.ipk
+Size: 723936
+MD5Sum: 9b0a1caee9bfc231dbe95bb4fbd7883f
+SHA256Sum: d3ee90b6d200ae3fea7552816c7dc6da09363ee4c5c3c65064273dbe8abb9d0e
 
 Package: enigma2-plugin-extensions-enhancedmoviecenter-zec
 Version: 4.0.1-r1

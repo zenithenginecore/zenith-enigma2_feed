@@ -118,7 +118,7 @@ MD5Sum: 6f0198a8bdb9f919f761837827b931e1
 SHA256Sum: c89cd43867882c737d9371d22456581aed02ac3a50511ad38c6dc45f151ba014
 
 Package: enigma2-plugin-extensions-smarttaskmaster-zec
-Version: 2.0.0-r0
+Version: 2.0.0-r1
 Description: Intelligent Automated System, Maintenance & Task Daemon.
 Section: extra
 Priority: optional
@@ -131,10 +131,10 @@ Provides: enigma2-plugin-extensions-smarttaskmaster
 Replaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby
 Conflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby
 Homepage: https://github.com/zenithenginecore
-Filename: enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r0_mipsel.ipk
+Filename: enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r1_mipsel.ipk
 Size: 77110
-MD5Sum: a23d6fdde205675b5eb6004d65c834a4
-SHA256Sum: e09954b66b4f514ab660ea658d0d1e995d5cf7b21f49303b48760b9b61faa53a
+MD5Sum: 7fa27da4305dbc6ae5f962199a8cb2fb
+SHA256Sum: 0f52df08bb82b510f6ffbe81682ae926549aa97de912c06d9ec9e8e21148ef51
 
 Package: enigma2-plugin-extensions-transmission-zec
 Version: 4.1.5-r0

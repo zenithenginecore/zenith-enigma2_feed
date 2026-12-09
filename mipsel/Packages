@@ -59,7 +59,7 @@ MD5Sum: 163334aebd3dfd8a0c73390b643fb44f
 SHA256Sum: e0485d9332e9c1f058b8880f5a690dabd17753f10eff1c63cf0d9851f90a6bd9
 
 Package: enigma2-plugin-extensions-epgrefresh-zec
-Version: 4.0.1-r0
+Version: 4.0.1-r1
 Description: Automatically refreshes EPG data in background or standby.
 Section: extra
 Priority: optional
@@ -72,10 +72,10 @@ Provides: enigma2-plugin-extensions-epgrefresh
 Replaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-epgrefresh-mod, enigma2-plugin-extensions-buyukbangpanel
 Conflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-epgrefresh-mod, enigma2-plugin-extensions-buyukbangpanel
 Homepage: https://github.com/opendreambox/enigma2-plugins
-Filename: enigma2-plugin-extensions-epgrefresh-zec_4.0.1-r0_mipsel.ipk
-Size: 64770
-MD5Sum: 27b6103800ccf5798f65514c9588be3d
-SHA256Sum: cb6d443fe08f7096e1b7b3a0a0f3d32435f9a855950d87836e0d997ad85dfc99
+Filename: enigma2-plugin-extensions-epgrefresh-zec_4.0.1-r1_mipsel.ipk
+Size: 64346
+MD5Sum: bb9a02d9d57834b6096a5c213bbed5c4
+SHA256Sum: 128971512c1297dd0f67dd79ad3e90249e2ac7112579c04208782d7be2eea271
 
 Package: enigma2-plugin-extensions-openwebif-zec
 Version: 1.5.2-r0

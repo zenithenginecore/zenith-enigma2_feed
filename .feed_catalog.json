@@ -15,6 +15,11 @@
       "filename": "enigma2-plugin-extensions-openwebif-zec_1.5.2-r0_arm.ipk",
       "stanza": "Package: enigma2-plugin-extensions-openwebif-zec\nVersion: 1.5.2-r0\nDescription: Control your receiver with a browser.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six\nRecommends: python-ipaddress, aio-grab\nProvides: enigma2-plugin-extensions-openwebif\nReplaces: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nConflicts: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nHomepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif\nFilename: enigma2-plugin-extensions-openwebif-zec_1.5.2-r0_arm.ipk\nSize: 5234070\nMD5Sum: 89b7d66879f35449362351dcfdd1b2fb\nSHA256Sum: fab05fafd618ebd1ffde5bd34a235bd1573ef5c0810b8e2e64507266b085cab9"
     },
+    "enigma2-plugin-extensions-opkg-tools-zec": {
+      "version": "1.4.1-r0",
+      "filename": "enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r0_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-opkg-tools-zec\nVersion: 1.4.1-r0\nDescription: IPKG/OPKG Pack / Unpack Tools for Enigma2.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: binutils\nProvides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nReplaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkg-tools-mod, enigma2-plugin-extensions-opkgtools\nConflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkg-tools-mod, enigma2-plugin-extensions-opkgtools\nHomepage: https://github.com/E2OpenPlugins\nFilename: enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r0_arm.ipk\nSize: 314136\nMD5Sum: 43bf21501fd0cbb5a2738d16d543edf4\nSHA256Sum: 9c3c96a12bff653a392c49d5c70a7db227530277f3fc6d4c870f1d752805d884"
+    },
     "enigma2-plugin-extensions-smarttaskmaster-zec": {
       "version": "2.0.0-r0",
       "filename": "enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r0_arm.ipk",
@@ -51,6 +56,11 @@
       "version": "1.5.2-r0",
       "filename": "enigma2-plugin-extensions-openwebif-zec_1.5.2-r0_mipsel.ipk",
       "stanza": "Package: enigma2-plugin-extensions-openwebif-zec\nVersion: 1.5.2-r0\nDescription: Control your receiver with a browser.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six\nRecommends: python-ipaddress, aio-grab\nProvides: enigma2-plugin-extensions-openwebif\nReplaces: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nConflicts: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nHomepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif\nFilename: enigma2-plugin-extensions-openwebif-zec_1.5.2-r0_mipsel.ipk\nSize: 6561890\nMD5Sum: 564ee46650365561240a6f246e2945c4\nSHA256Sum: 6c7c9aa4548db1115be8d9de5f4d6e6881e0cfee43b66a52ef7a074c6f74a023"
+    },
+    "enigma2-plugin-extensions-opkg-tools-zec": {
+      "version": "1.4.1-r0",
+      "filename": "enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r0_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-opkg-tools-zec\nVersion: 1.4.1-r0\nDescription: IPKG/OPKG Pack / Unpack Tools for Enigma2.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: binutils\nProvides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nReplaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkg-tools-mod, enigma2-plugin-extensions-opkgtools\nConflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkg-tools-mod, enigma2-plugin-extensions-opkgtools\nHomepage: https://github.com/E2OpenPlugins\nFilename: enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r0_mipsel.ipk\nSize: 357320\nMD5Sum: 6f0198a8bdb9f919f761837827b931e1\nSHA256Sum: c89cd43867882c737d9371d22456581aed02ac3a50511ad38c6dc45f151ba014"
     },
     "enigma2-plugin-extensions-smarttaskmaster-zec": {
       "version": "2.0.0-r0",

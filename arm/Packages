@@ -137,7 +137,7 @@ MD5Sum: 69d37325e581ce2d32f2bfb18be988ae
 SHA256Sum: ea5c0862b10cad62fcaf0b83ac23bd27f0409e6b244dd9bd0673b0075fce3b07
 
 Package: enigma2-plugin-extensions-transmission-zec
-Version: 4.1.5-r0
+Version: 4.1.5-r1
 Description: Transmission 4.1.5 BitTorrent client (statically linked for Vu+ 4K ARMv7). Zero external library dependencies.
 Section: network
 Priority: optional
@@ -151,10 +151,10 @@ Replaces: enigma2-plugin-extensions-transmission, enigma2-plugin-extensions-tran
 Conflicts: enigma2-plugin-extensions-transmission, enigma2-plugin-extensions-transmission-mod,, transmission, transmission-client
 Homepage: https://transmissionbt.com/
 Source: https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4.tar.xz
-Filename: enigma2-plugin-extensions-transmission-zec_4.1.5-r0_arm.ipk
-Size: 4469550
-MD5Sum: 2768bb9087d796146c39d1ed803ec728
-SHA256Sum: 070e707f189fe53619dbae4e5810d6d862b73cfdc25bfc662ef5786ed1ec82a4
+Filename: enigma2-plugin-extensions-transmission-zec_4.1.5-r1_arm.ipk
+Size: 4449384
+MD5Sum: 18071504670d05a5ff7e03e14a033751
+SHA256Sum: 6de8b2843cd1b49665c8296c8bbb16d30ee5ad952b96f755dab6d4a5fdd889bc
 
 Package: enigma2-plugin-skin-iflatfhd-zec
 Version: 7.1.1-r1

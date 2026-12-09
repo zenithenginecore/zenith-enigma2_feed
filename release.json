@@ -2,5 +2,6 @@
   "enigma2-plugin-extensions-epgexport-zec": false,
   "enigma2-plugin-extensions-epgrefresh-zec": false,
   "enigma2-plugin-extensions-opkg-tools-zec": false,
+  "enigma2-plugin-extensions-smarttaskmaster-zec": false,
   "enigma2-plugin-skin-iflatfhd-zec": false
 }

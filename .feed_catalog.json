@@ -1,0 +1,16 @@
+{
+  "arm": {
+    "enigma2-plugin-extensions-epgexport-zec": {
+      "version": "1.5.1-r2",
+      "filename": "enigma2-plugin-extensions-epgexport-zec_1.5.1-r2_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-epgexport-zec\nVersion: 1.5.1-r2\nDescription: EPGExport exports EPG data from Enigma2 receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-xml, python-compression, python-pkgutil\nRecommends: python-backports-lzma, python-lzma\nProvides: enigma2-plugin-extensions-epgexport\nReplaces: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod\nConflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed\nHomepage: https://github.com/leaskovski/EPGExport\nFilename: enigma2-plugin-extensions-epgexport-zec_1.5.1-r2_arm.ipk\nSize: 43262\nMD5Sum: 1fb576e3efe19c3737c60fcd7369a1ea\nSHA256Sum: c2df814bf8bc9b790c3e870e577c94a6e1fe674963695acb2145f428470897c4"
+    }
+  },
+  "mipsel": {
+    "enigma2-plugin-extensions-epgexport-zec": {
+      "version": "1.5.1-r2",
+      "filename": "enigma2-plugin-extensions-epgexport-zec_1.5.1-r2_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-epgexport-zec\nVersion: 1.5.1-r2\nDescription: EPGExport exports EPG data from Enigma2 receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-xml, python-compression, python-pkgutil\nRecommends: python-backports-lzma, python-lzma\nProvides: enigma2-plugin-extensions-epgexport\nReplaces: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod\nConflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed\nHomepage: https://github.com/leaskovski/EPGExport\nFilename: enigma2-plugin-extensions-epgexport-zec_1.5.1-r2_mipsel.ipk\nSize: 49220\nMD5Sum: 4cf5b18bd1abee2faeb81388bc68e978\nSHA256Sum: 6e062bfc5b250415899ef205c259c49371716933776205b35f913605f1b78cf7"
+    }
+  }
+}

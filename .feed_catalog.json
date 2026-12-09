@@ -20,6 +20,11 @@
       "filename": "enigma2-plugin-extensions-epgrefresh-zec_4.0.1-r2_arm.ipk",
       "stanza": "Package: enigma2-plugin-extensions-epgrefresh-zec\nVersion: 4.0.1-r2\nDescription: Automatically refreshes EPG data in background or standby.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-sqlite3, python-xml, python-codecs\nProvides: enigma2-plugin-extensions-epgrefresh\nReplaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-epgrefresh-mod, enigma2-plugin-extensions-buyukbangpanel\nConflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-epgrefresh-mod, enigma2-plugin-extensions-buyukbangpanel\nHomepage: https://github.com/opendreambox/enigma2-plugins\nFilename: enigma2-plugin-extensions-epgrefresh-zec_4.0.1-r2_arm.ipk\nSize: 55312\nMD5Sum: cf1d468cd70ce6a37f9a1d6e87f7b6b3\nSHA256Sum: 938b62d58b2b5173109d0df8ef10854e8d25a6700331f9ed193e156808de0230"
     },
+    "enigma2-plugin-extensions-openwebif-zec": {
+      "version": "1.5.2-r2",
+      "filename": "enigma2-plugin-extensions-openwebif-zec_1.5.2-r2_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-openwebif-zec\nVersion: 1.5.2-r2\nDescription: Control your receiver with a browser.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six\nRecommends: python-ipaddress, aio-grab\nProvides: enigma2-plugin-extensions-openwebif\nReplaces: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nConflicts: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nHomepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif\nFilename: enigma2-plugin-extensions-openwebif-zec_1.5.2-r2_arm.ipk\nSize: 5234254\nMD5Sum: df6005b02a9b37ea4faba9868017aae7\nSHA256Sum: e53c818e43750b5821b9218bed0899d75bcffda0987031a5d82c753e6ab3c42a"
+    },
     "enigma2-plugin-extensions-opkg-tools-zec": {
       "version": "1.4.1-r1",
       "filename": "enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r1_arm.ipk",
@@ -66,6 +71,11 @@
       "version": "4.0.1-r2",
       "filename": "enigma2-plugin-extensions-epgrefresh-zec_4.0.1-r2_mipsel.ipk",
       "stanza": "Package: enigma2-plugin-extensions-epgrefresh-zec\nVersion: 4.0.1-r2\nDescription: Automatically refreshes EPG data in background or standby.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-sqlite3, python-xml, python-codecs\nProvides: enigma2-plugin-extensions-epgrefresh\nReplaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-epgrefresh-mod, enigma2-plugin-extensions-buyukbangpanel\nConflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-epgrefresh-mod, enigma2-plugin-extensions-buyukbangpanel\nHomepage: https://github.com/opendreambox/enigma2-plugins\nFilename: enigma2-plugin-extensions-epgrefresh-zec_4.0.1-r2_mipsel.ipk\nSize: 64350\nMD5Sum: 8e81f6d857d36f6ea692f2ee82a2bd11\nSHA256Sum: a7dd3bafdd0532d96e79ae1cca4aab219a0f2ad6a45fe302694469ccafba5c29"
+    },
+    "enigma2-plugin-extensions-openwebif-zec": {
+      "version": "1.5.2-r2",
+      "filename": "enigma2-plugin-extensions-openwebif-zec_1.5.2-r2_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-openwebif-zec\nVersion: 1.5.2-r2\nDescription: Control your receiver with a browser.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six\nRecommends: python-ipaddress, aio-grab\nProvides: enigma2-plugin-extensions-openwebif\nReplaces: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nConflicts: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nHomepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif\nFilename: enigma2-plugin-extensions-openwebif-zec_1.5.2-r2_mipsel.ipk\nSize: 6562132\nMD5Sum: 351621c498be92e4833bc9c5e313ebf5\nSHA256Sum: 1d48c29e7717332457b63f236623527cc5ae3ce50145f79fd867df56943e69f2"
     },
     "enigma2-plugin-extensions-opkg-tools-zec": {
       "version": "1.4.1-r1",

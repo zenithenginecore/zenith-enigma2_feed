@@ -3,6 +3,7 @@
   "enigma2-plugin-extensions-enhancedmoviecenter-zec": false,
   "enigma2-plugin-extensions-epgexport-zec": false,
   "enigma2-plugin-extensions-epgrefresh-zec": false,
+  "enigma2-plugin-extensions-openwebif-zec": false,
   "enigma2-plugin-extensions-opkg-tools-zec": false,
   "enigma2-plugin-extensions-smarttaskmaster-zec": false,
   "enigma2-plugin-extensions-transmission-zec": false,

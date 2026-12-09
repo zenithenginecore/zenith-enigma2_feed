@@ -1,5 +1,10 @@
 {
   "arm": {
+    "enigma2-plugin-extensions-automatic-fullbackup-mod": {
+      "version": "7.3.1-r0",
+      "filename": "enigma2-plugin-extensions-automatic-fullbackup-mod_7.3.1-r0_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-automatic-fullbackup-mod\nVersion: 7.3.1-r0\nDescription: Automatic full backup and manual flashing for Broadcom and ARM based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: ofgwrite, zip, bzip2, dosfstools, mtd-utils, mtd-utils-ubifs\nProvides: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nReplaces: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nConflicts: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nHomepage: https://github.com/Dima73/automatic-full-backup\nFilename: enigma2-plugin-extensions-automatic-fullbackup-mod_7.3.1-r0_arm.ipk\nSize: 723932\nMD5Sum: 48cfebb93ebc3a154044a9b0a83a0948\nSHA256Sum: 880b8d22322e35ad46d75cc2d32c19c538e15f6b55d0473ecbae143fc45a3496"
+    },
     "enigma2-plugin-extensions-enhancedmoviecenter-mod": {
       "version": "4.0.1-r0",
       "filename": "enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r0_arm.ipk",
@@ -37,6 +42,11 @@
     }
   },
   "mipsel": {
+    "enigma2-plugin-extensions-automatic-fullbackup-mod": {
+      "version": "7.3.1-r0",
+      "filename": "enigma2-plugin-extensions-automatic-fullbackup-mod_7.3.1-r0_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-automatic-fullbackup-mod\nVersion: 7.3.1-r0\nDescription: Automatic full backup and manual flashing for Broadcom and ARM based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: ofgwrite, zip, bzip2, dosfstools, mtd-utils, mtd-utils-ubifs\nProvides: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nReplaces: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nConflicts: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nHomepage: https://github.com/Dima73/automatic-full-backup\nFilename: enigma2-plugin-extensions-automatic-fullbackup-mod_7.3.1-r0_mipsel.ipk\nSize: 861308\nMD5Sum: ac1b27caecb3e9053d043f90cc08d6a7\nSHA256Sum: 7207de8a1783f24c9c1bc1d13e209e35b71bde1df3fbe018a9108d1918885f35"
+    },
     "enigma2-plugin-extensions-enhancedmoviecenter-mod": {
       "version": "4.0.1-r0",
       "filename": "enigma2-plugin-extensions-enhancedmoviecenter-mod_4.0.1-r0_mipsel.ipk",

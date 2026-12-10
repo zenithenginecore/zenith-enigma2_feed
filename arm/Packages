@@ -19,7 +19,7 @@ MD5Sum: 6d93947bc67cdc81cc19e649607c1ced
 SHA256Sum: f2a731b8cfa80bfa9663c8c9137cf3de80a22c43781b3e14533afe61e9c9bef1
 
 Package: enigma2-plugin-extensions-enhancedmoviecenter-zec
-Version: 4.0.1-r0
+Version: 4.0.1-r1
 Description: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.
 Section: extra
 Priority: optional
@@ -33,10 +33,10 @@ Provides: enigma2-plugin-extensions-enhancedmoviecenter
 Replaces: enigma2-plugin-extensions-enhancedmoviecenter, enigma2-plugin-extensions-enhancedmoviecenter-mod
 Conflicts: enigma2-plugin-extensions-enhancedmoviecenter, enigma2-plugin-extensions-enhancedmoviecenter-mod
 Homepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter
-Filename: enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r0_arm.ipk
-Size: 667816
-MD5Sum: ba0a9a33fad11cb52bc043fce8b669e5
-SHA256Sum: 8b0efd0be107eddddbcc8c1ca51324badcfe84e96f76b63b2afc854bc42ad121
+Filename: enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r1_arm.ipk
+Size: 667822
+MD5Sum: a8a65583fd051189b8fc7c10177b952d
+SHA256Sum: 1b57b40e8a0132602c144d3d4deab3d85379a819d619b2e14978b8f319678ebe
 
 Package: enigma2-plugin-extensions-epgexport-zec
 Version: 1.5.1-r1

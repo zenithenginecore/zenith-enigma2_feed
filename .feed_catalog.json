@@ -9,6 +9,11 @@
       "version": "1.4.1-r0",
       "filename": "enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r0_arm.ipk",
       "stanza": "Package: enigma2-plugin-extensions-opkg-tools-zec\nVersion: 1.4.1-r0\nDescription: IPKG/OPKG Pack / Unpack Tools for Enigma2.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: binutils\nProvides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nReplaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkg-tools-mod, enigma2-plugin-extensions-opkgtools, enigma2-plugin-extensions-opkgtools-mod\nConflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkg-tools-mod, enigma2-plugin-extensions-opkgtools, enigma2-plugin-extensions-opkgtools-mod\nHomepage: https://github.com/E2OpenPlugins\nFilename: enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r0_arm.ipk\nSize: 314024\nMD5Sum: 770554bb31b63ef1055ce20c21b681a8\nSHA256Sum: 72377f0b9f3a7a0bf9232a8e7577e1fe53b9a5eeda28e3aae2c8ee56992def52"
+    },
+    "enigma2-plugin-skin-iflatfhd-zec": {
+      "version": "7.1.1-r0",
+      "filename": "enigma2-plugin-skin-iflatfhd-zec_7.1.1-r0_arm.ipk",
+      "stanza": "Package: enigma2-plugin-skin-iflatfhd-zec\nVersion: 7.1.1-r0\nDescription: Full HD Skin for VTi images, powered by Nathanael and gordon55.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-skins\nDepends: enigma2, enigma2-plugin-systemplugins-exteventinfohandler\nRecommends: enigma2-plugin-extensions-vweather3\nProvides: enigma2-plugin-skin-iflatfhd\nReplaces: enigma2-plugin-skin-iflatfhd, enigma2-plugin-skin-iflatfhd-mod\nConflicts: enigma2-plugin-skin-iflatfhd, enigma2-plugin-skin-iflatfhd-mod\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-skin-iflatfhd-zec_7.1.1-r0_arm.ipk\nSize: 7688150\nMD5Sum: 50638adbdff7bd7a9a092d4f7e874625\nSHA256Sum: c07e7798feb7bad788a4f03087f2b6dddf4a091d51ee9188accaae67969fe8bc"
     }
   },
   "mipsel": {
@@ -21,6 +26,11 @@
       "version": "1.4.1-r0",
       "filename": "enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r0_mipsel.ipk",
       "stanza": "Package: enigma2-plugin-extensions-opkg-tools-zec\nVersion: 1.4.1-r0\nDescription: IPKG/OPKG Pack / Unpack Tools for Enigma2.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: binutils\nProvides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nReplaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkg-tools-mod, enigma2-plugin-extensions-opkgtools, enigma2-plugin-extensions-opkgtools-mod\nConflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkg-tools-mod, enigma2-plugin-extensions-opkgtools, enigma2-plugin-extensions-opkgtools-mod\nHomepage: https://github.com/E2OpenPlugins\nFilename: enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r0_mipsel.ipk\nSize: 357252\nMD5Sum: fd06f6f80529f9d077dffe6306a0ef8f\nSHA256Sum: 09f610b6a462c8157e5ed86002332a2762560311147c3e8db1380e8fe9aa4b64"
+    },
+    "enigma2-plugin-skin-iflatfhd-zec": {
+      "version": "7.1.1-r0",
+      "filename": "enigma2-plugin-skin-iflatfhd-zec_7.1.1-r0_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-skin-iflatfhd-zec\nVersion: 7.1.1-r0\nDescription: Full HD Skin for VTi images, powered by Nathanael and gordon55.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-skins\nDepends: enigma2, enigma2-plugin-systemplugins-exteventinfohandler\nRecommends: enigma2-plugin-extensions-vweather3\nProvides: enigma2-plugin-skin-iflatfhd\nReplaces: enigma2-plugin-skin-iflatfhd, enigma2-plugin-skin-iflatfhd-mod\nConflicts: enigma2-plugin-skin-iflatfhd, enigma2-plugin-skin-iflatfhd-mod\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-skin-iflatfhd-zec_7.1.1-r0_mipsel.ipk\nSize: 8176328\nMD5Sum: 3fbd1a285e45a8b87bb79830b4c30b1f\nSHA256Sum: 7fae7b6e10b5ac02c6427e2b8586b1d43ba3c123efc11b1826d6f883e1c493e8"
     }
   }
 }

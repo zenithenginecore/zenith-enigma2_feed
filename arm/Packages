@@ -136,6 +136,26 @@ Size: 66224
 MD5Sum: 2432c3d678fa06b119a09b9ece6cc761
 SHA256Sum: 061208ff9bb48a94d0d6a663176cce40ccbe51e9c59f79f13dbf975716382ff9
 
+Package: enigma2-plugin-extensions-transmission-zec
+Version: 4.1.5-r0
+Description: Transmission 4.1.5 BitTorrent client for Enigma2 (ARM & MIPSel). Zero external library dependencies.
+Section: network
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: transmission
+Depends: enigma2
+Provides: enigma2-plugin-extensions-transmission, transmission, transmission-client
+Replaces: enigma2-plugin-extensions-transmission, enigma2-plugin-extensions-transmission-mod, transmission, transmission-client
+Conflicts: enigma2-plugin-extensions-transmission, enigma2-plugin-extensions-transmission-mod, transmission, transmission-client
+Homepage: https://transmissionbt.com/
+Source: https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5.tar.xz
+Filename: enigma2-plugin-extensions-transmission-zec_4.1.5-r0_arm.ipk
+Size: 4450308
+MD5Sum: a7ce6cb6aa18e60689bcb9b47894bee8
+SHA256Sum: 12f7f48a59b7f21f1571f43dfee32dd439cda1fdca977ec553f3640391fae98a
+
 Package: enigma2-plugin-skin-iflatfhd-zec
 Version: 7.1.1-r0
 Description: Full HD Skin for VTi images, powered by Nathanael and gordon55.

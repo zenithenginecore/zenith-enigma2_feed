@@ -157,7 +157,7 @@ MD5Sum: 1fb8b3966a6ac6f5745c3b0fda1b97c6
 SHA256Sum: 95bbdb40402b033e75f19f53c9c2bfb82a206ddc8aa036e796e3da6f1febfb4e
 
 Package: enigma2-plugin-skin-iflatfhd-zec
-Version: 7.1.1-r0
+Version: 7.1.1-r1
 Description: Full HD Skin for VTi images, powered by Nathanael and gordon55.
 Section: extra
 Priority: optional
@@ -171,10 +171,10 @@ Provides: enigma2-plugin-skin-iflatfhd
 Replaces: enigma2-plugin-skin-iflatfhd, enigma2-plugin-skin-iflatfhd-mod
 Conflicts: enigma2-plugin-skin-iflatfhd, enigma2-plugin-skin-iflatfhd-mod
 Homepage: https://www.vuplus-support.org
-Filename: enigma2-plugin-skin-iflatfhd-zec_7.1.1-r0_mipsel.ipk
-Size: 8176328
-MD5Sum: 3fbd1a285e45a8b87bb79830b4c30b1f
-SHA256Sum: 7fae7b6e10b5ac02c6427e2b8586b1d43ba3c123efc11b1826d6f883e1c493e8
+Filename: enigma2-plugin-skin-iflatfhd-zec_7.1.1-r1_mipsel.ipk
+Size: 8176232
+MD5Sum: a0a1784d219768de785a4bcecc9dcc41
+SHA256Sum: 0866d9540074eaaa7304c1edc33cfba88f1e30fc663bdc516f9fd97d22b20ff1
 
 Package: enigma2-plugin-systemplugins-fastchannelchange-zec
 Version: 16.0.1-r1

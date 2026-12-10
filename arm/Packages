@@ -57,3 +57,22 @@ Filename: enigma2-plugin-skin-iflatfhd-zec_7.1.1-r0_arm.ipk
 Size: 7688150
 MD5Sum: 50638adbdff7bd7a9a092d4f7e874625
 SHA256Sum: c07e7798feb7bad788a4f03087f2b6dddf4a091d51ee9188accaae67969fe8bc
+
+Package: enigma2-plugin-systemplugins-fastchannelchange-zec
+Version: 16.0.1-r0
+Description: Fast Channel Change (FCC) allows instant channel switching on Vu+ receivers with FBC tuners.
+Section: system
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: vti-systemplugins
+Depends: enigma2
+Provides: enigma2-plugin-systemplugins-fastchannelchange
+Replaces: enigma2-plugin-systemplugins-fastchannelchange, enigma2-plugin-systemplugins-fastchannelchange-mod
+Conflicts: enigma2-plugin-systemplugins-fastchannelchange, enigma2-plugin-systemplugins-fastchannelchange-mod
+Homepage: https://www.vuplus-support.org
+Filename: enigma2-plugin-systemplugins-fastchannelchange-zec_16.0.1-r0_arm.ipk
+Size: 25054
+MD5Sum: 31f77f9d017bd417689314761a799a3b
+SHA256Sum: a2c5728ee085a793b809a7db46d6c403a5020a4200c2fef03016cc0d8bc38728

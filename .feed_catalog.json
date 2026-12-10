@@ -10,6 +10,11 @@
       "filename": "enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r0_arm.ipk",
       "stanza": "Package: enigma2-plugin-extensions-opkg-tools-zec\nVersion: 1.4.1-r0\nDescription: IPKG/OPKG Pack / Unpack Tools for Enigma2.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: binutils\nProvides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nReplaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkg-tools-mod, enigma2-plugin-extensions-opkgtools, enigma2-plugin-extensions-opkgtools-mod\nConflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkg-tools-mod, enigma2-plugin-extensions-opkgtools, enigma2-plugin-extensions-opkgtools-mod\nHomepage: https://github.com/E2OpenPlugins\nFilename: enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r0_arm.ipk\nSize: 314024\nMD5Sum: 770554bb31b63ef1055ce20c21b681a8\nSHA256Sum: 72377f0b9f3a7a0bf9232a8e7577e1fe53b9a5eeda28e3aae2c8ee56992def52"
     },
+    "enigma2-plugin-extensions-smarttaskmaster-zec": {
+      "version": "2.0.0-r0",
+      "filename": "enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r0_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-smarttaskmaster-zec\nVersion: 2.0.0-r0\nDescription: Intelligent Automated System, Maintenance & Task Daemon.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-core, python-json, python-subprocess\nProvides: enigma2-plugin-extensions-smarttaskmaster\nReplaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nConflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nHomepage: https://github.com/zenithenginecore\nFilename: enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r0_arm.ipk\nSize: 66224\nMD5Sum: 2432c3d678fa06b119a09b9ece6cc761\nSHA256Sum: 061208ff9bb48a94d0d6a663176cce40ccbe51e9c59f79f13dbf975716382ff9"
+    },
     "enigma2-plugin-skin-iflatfhd-zec": {
       "version": "7.1.1-r0",
       "filename": "enigma2-plugin-skin-iflatfhd-zec_7.1.1-r0_arm.ipk",
@@ -31,6 +36,11 @@
       "version": "1.4.1-r0",
       "filename": "enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r0_mipsel.ipk",
       "stanza": "Package: enigma2-plugin-extensions-opkg-tools-zec\nVersion: 1.4.1-r0\nDescription: IPKG/OPKG Pack / Unpack Tools for Enigma2.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: binutils\nProvides: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkgtools\nReplaces: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkg-tools-mod, enigma2-plugin-extensions-opkgtools, enigma2-plugin-extensions-opkgtools-mod\nConflicts: enigma2-plugin-extensions-opkg-tools, enigma2-plugin-extensions-opkg-tools-mod, enigma2-plugin-extensions-opkgtools, enigma2-plugin-extensions-opkgtools-mod\nHomepage: https://github.com/E2OpenPlugins\nFilename: enigma2-plugin-extensions-opkg-tools-zec_1.4.1-r0_mipsel.ipk\nSize: 357252\nMD5Sum: fd06f6f80529f9d077dffe6306a0ef8f\nSHA256Sum: 09f610b6a462c8157e5ed86002332a2762560311147c3e8db1380e8fe9aa4b64"
+    },
+    "enigma2-plugin-extensions-smarttaskmaster-zec": {
+      "version": "2.0.0-r0",
+      "filename": "enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r0_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-smarttaskmaster-zec\nVersion: 2.0.0-r0\nDescription: Intelligent Automated System, Maintenance & Task Daemon.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-core, python-json, python-subprocess\nProvides: enigma2-plugin-extensions-smarttaskmaster\nReplaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nConflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nHomepage: https://github.com/zenithenginecore\nFilename: enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r0_mipsel.ipk\nSize: 77330\nMD5Sum: 72aa014d007ab32020e0569086ac4140\nSHA256Sum: 78ae56245e303312f631e561b6f25729a9d9bee57717e262617399ac1dc0b880"
     },
     "enigma2-plugin-skin-iflatfhd-zec": {
       "version": "7.1.1-r0",

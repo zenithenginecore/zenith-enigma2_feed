@@ -38,6 +38,25 @@ Size: 314024
 MD5Sum: 770554bb31b63ef1055ce20c21b681a8
 SHA256Sum: 72377f0b9f3a7a0bf9232a8e7577e1fe53b9a5eeda28e3aae2c8ee56992def52
 
+Package: enigma2-plugin-extensions-smarttaskmaster-zec
+Version: 2.0.0-r0
+Description: Intelligent Automated System, Maintenance & Task Daemon.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-core, python-json, python-subprocess
+Provides: enigma2-plugin-extensions-smarttaskmaster
+Replaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby
+Conflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby
+Homepage: https://github.com/zenithenginecore
+Filename: enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r0_arm.ipk
+Size: 66224
+MD5Sum: 2432c3d678fa06b119a09b9ece6cc761
+SHA256Sum: 061208ff9bb48a94d0d6a663176cce40ccbe51e9c59f79f13dbf975716382ff9
+
 Package: enigma2-plugin-skin-iflatfhd-zec
 Version: 7.1.1-r0
 Description: Full HD Skin for VTi images, powered by Nathanael and gordon55.

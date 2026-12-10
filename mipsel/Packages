@@ -58,6 +58,25 @@ Size: 48906
 MD5Sum: 4b18e074a8e1ec712f48e4247d12ec74
 SHA256Sum: 62fb5b48d0e354b2ca30284ddf5521c4e876d5b12ca5569f8bc44b67af9001ff
 
+Package: enigma2-plugin-extensions-epgrefresh-zec
+Version: 4.0.1-r0
+Description: Automatically refreshes EPG data in background or standby.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-sqlite3, python-xml, python-codecs
+Provides: enigma2-plugin-extensions-epgrefresh
+Replaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-epgrefresh-mod, enigma2-plugin-extensions-buyukbangpanel
+Conflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-epgrefresh-mod, enigma2-plugin-extensions-buyukbangpanel
+Homepage: https://github.com/opendreambox/enigma2-plugins
+Filename: enigma2-plugin-extensions-epgrefresh-zec_4.0.1-r0_mipsel.ipk
+Size: 64284
+MD5Sum: 9e7e53203bc475b2ccc9d779e974179f
+SHA256Sum: 4012a37400087a7606a4ceeb26f910303490e46950b705fdf6156ae2b0208880
+
 Package: enigma2-plugin-extensions-openwebif-zec
 Version: 1.5.2-r0
 Description: Control your receiver with a browser.

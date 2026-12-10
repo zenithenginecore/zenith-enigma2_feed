@@ -38,6 +38,26 @@ Size: 667816
 MD5Sum: ba0a9a33fad11cb52bc043fce8b669e5
 SHA256Sum: 8b0efd0be107eddddbcc8c1ca51324badcfe84e96f76b63b2afc854bc42ad121
 
+Package: enigma2-plugin-extensions-epgexport-zec
+Version: 1.5.1-r0
+Description: EPGExport exports EPG data from Enigma2 receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-xml, python-compression, python-pkgutil
+Recommends: python-backports-lzma, python-lzma
+Provides: enigma2-plugin-extensions-epgexport
+Replaces: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed
+Conflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed
+Homepage: https://github.com/leaskovski/EPGExport
+Filename: enigma2-plugin-extensions-epgexport-zec_1.5.1-r0_arm.ipk
+Size: 43414
+MD5Sum: 333ecda1edcb86ef3c653665f040af72
+SHA256Sum: 04b466e4f97f8e28f627e9c780e796801ce780b2d1fe6788603332774a1f5d41
+
 Package: enigma2-plugin-extensions-openwebif-zec
 Version: 1.5.2-r0
 Description: Control your receiver with a browser.

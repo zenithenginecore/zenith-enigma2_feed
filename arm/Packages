@@ -18,6 +18,26 @@ Size: 723816
 MD5Sum: 0ccca7232dd931dc994c02f5a199e840
 SHA256Sum: 4430ff58910d3c06efd3df5c919c083d4f6e08b824e20370918347c63d9895a2
 
+Package: enigma2-plugin-extensions-enhancedmoviecenter-zec
+Version: 4.0.1-r0
+Description: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-json, python-html
+Recommends: python-requests, python-imaging, python-mutagen
+Provides: enigma2-plugin-extensions-enhancedmoviecenter
+Replaces: enigma2-plugin-extensions-enhancedmoviecenter, enigma2-plugin-extensions-enhancedmoviecenter-mod
+Conflicts: enigma2-plugin-extensions-enhancedmoviecenter, enigma2-plugin-extensions-enhancedmoviecenter-mod
+Homepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter
+Filename: enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r0_arm.ipk
+Size: 667816
+MD5Sum: ba0a9a33fad11cb52bc043fce8b669e5
+SHA256Sum: 8b0efd0be107eddddbcc8c1ca51324badcfe84e96f76b63b2afc854bc42ad121
+
 Package: enigma2-plugin-extensions-openwebif-zec
 Version: 1.5.2-r0
 Description: Control your receiver with a browser.

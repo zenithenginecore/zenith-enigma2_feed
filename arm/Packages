@@ -39,7 +39,7 @@ MD5Sum: ba0a9a33fad11cb52bc043fce8b669e5
 SHA256Sum: 8b0efd0be107eddddbcc8c1ca51324badcfe84e96f76b63b2afc854bc42ad121
 
 Package: enigma2-plugin-extensions-epgexport-zec
-Version: 1.5.1-r0
+Version: 1.5.1-r1
 Description: EPGExport exports EPG data from Enigma2 receivers.
 Section: extra
 Priority: optional
@@ -53,10 +53,10 @@ Provides: enigma2-plugin-extensions-epgexport
 Replaces: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed
 Conflicts: enigma2-plugin-extensions-epgexport, enigma2-plugin-extensions-epgexport-mod, enigma2-plugin-extensions-goldenpanel, enigma2-plugin-extensions-goldenfeed
 Homepage: https://github.com/leaskovski/EPGExport
-Filename: enigma2-plugin-extensions-epgexport-zec_1.5.1-r0_arm.ipk
-Size: 43414
-MD5Sum: 333ecda1edcb86ef3c653665f040af72
-SHA256Sum: 04b466e4f97f8e28f627e9c780e796801ce780b2d1fe6788603332774a1f5d41
+Filename: enigma2-plugin-extensions-epgexport-zec_1.5.1-r1_arm.ipk
+Size: 43154
+MD5Sum: 100c897bc3858f06eaef837c226dd72b
+SHA256Sum: 77e8760a4da0e7d25ad62b985175ef1de32711b130c255d690b132559dd7022f
 
 Package: enigma2-plugin-extensions-epgrefresh-zec
 Version: 4.0.1-r0

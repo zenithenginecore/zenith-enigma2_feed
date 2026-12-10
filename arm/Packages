@@ -1,3 +1,23 @@
+Package: enigma2-plugin-extensions-automatic-fullbackup-zec
+Version: 7.3.1-r0
+Description: Automatic full backup and manual flashing for Broadcom and ARM based receivers.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2
+Recommends: ofgwrite, zip, bzip2, dosfstools, mtd-utils, mtd-utils-ubifs
+Provides: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup
+Replaces: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-automatic-fullbackup-mod, enigma2-plugin-extensions-fullbackup, enigma2-plugin-extensions-fullbackup-mod
+Conflicts: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-automatic-fullbackup-mod, enigma2-plugin-extensions-fullbackup, enigma2-plugin-extensions-fullbackup-mod
+Homepage: https://github.com/Dima73/automatic-full-backup
+Filename: enigma2-plugin-extensions-automatic-fullbackup-zec_7.3.1-r0_arm.ipk
+Size: 723816
+MD5Sum: 0ccca7232dd931dc994c02f5a199e840
+SHA256Sum: 4430ff58910d3c06efd3df5c919c083d4f6e08b824e20370918347c63d9895a2
+
 Package: enigma2-plugin-extensions-opkg-tools-zec
 Version: 1.4.1-r0
 Description: IPKG/OPKG Pack / Unpack Tools for Enigma2.

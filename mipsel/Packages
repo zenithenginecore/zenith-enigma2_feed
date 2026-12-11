@@ -137,7 +137,7 @@ MD5Sum: 8ef7e2cd82fdec6d418e70e6f05c0f44
 SHA256Sum: 50790a5fa5afad6a99ea32925bbe36a30a1383e677614d569af13b3fb8312b7b
 
 Package: enigma2-plugin-extensions-transmission-zec
-Version: 4.1.5-r2
+Version: 4.1.5-r3
 Description: Transmission 4.1.5 BitTorrent client for Enigma2 (ARM & MIPSel). Zero external library dependencies.
 Section: network
 Priority: optional
@@ -151,10 +151,10 @@ Replaces: enigma2-plugin-extensions-transmission, enigma2-plugin-extensions-tran
 Conflicts: enigma2-plugin-extensions-transmission, enigma2-plugin-extensions-transmission-mod, transmission, transmission-client
 Homepage: https://transmissionbt.com/
 Source: https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5.tar.xz
-Filename: enigma2-plugin-extensions-transmission-zec_4.1.5-r2_mipsel.ipk
-Size: 14861850
-MD5Sum: 379ccdbce4ff29b0793fdade38376b2a
-SHA256Sum: 0f3df8d63f5e2293129519dfa838c0a7107c7ed32dd13bd5637fccfeebd7fe33
+Filename: enigma2-plugin-extensions-transmission-zec_4.1.5-r3_mipsel.ipk
+Size: 14862668
+MD5Sum: 9b550f793e687b366cbcab748e783efc
+SHA256Sum: 6127dd1150f66b2c502849e80a44cc1b241249000ffc3e7db5916f971d295a1c
 
 Package: enigma2-plugin-skin-iflatfhd-zec
 Version: 7.1.1-r1

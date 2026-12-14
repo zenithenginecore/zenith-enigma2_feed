@@ -1,0 +1,19 @@
+Package: enigma2-plugin-skin-iflatfhd-zec
+Version: 7.1.1-r1
+Description: Full HD Skin for VTi images, powered by Nathanael and gordon55.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: vti-skins
+Depends: enigma2, enigma2-plugin-systemplugins-exteventinfohandler
+Recommends: enigma2-plugin-extensions-vweather3
+Provides: enigma2-plugin-skin-iflatfhd
+Replaces: enigma2-plugin-skin-iflatfhd, enigma2-plugin-skin-iflatfhd-mod
+Conflicts: enigma2-plugin-skin-iflatfhd, enigma2-plugin-skin-iflatfhd-mod
+Homepage: https://www.vuplus-support.org
+Filename: enigma2-plugin-skin-iflatfhd-zec_7.1.1-r1_arm.ipk
+Size: 7687752
+MD5Sum: 7531d7609a99a52a3aeef87d832a33dc
+SHA256Sum: b03445feb00010154e54e6508de1ee8e394190b8bc210f2244f565e762820305

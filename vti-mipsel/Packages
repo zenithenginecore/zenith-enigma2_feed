@@ -1,3 +1,42 @@
+Package: enigma2-plugin-extensions-smarttaskmaster-zec
+Version: 2.0.0-r2
+Description: Intelligent Automated System, Maintenance & Task Daemon.
+Section: extra
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugins
+Depends: enigma2, python-core, python-json, python-subprocess
+Provides: enigma2-plugin-extensions-smarttaskmaster
+Replaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby
+Conflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby
+Homepage: https://github.com/zenithenginecore
+Filename: enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r2_mipsel.ipk
+Size: 77374
+MD5Sum: 8ef7e2cd82fdec6d418e70e6f05c0f44
+SHA256Sum: 50790a5fa5afad6a99ea32925bbe36a30a1383e677614d569af13b3fb8312b7b
+
+Package: enigma2-plugin-extensions-transmission-zec
+Version: 4.1.5-r3
+Description: Transmission 4.1.5 BitTorrent client for Enigma2 (ARM & MIPSel). Zero external library dependencies.
+Section: network
+Priority: optional
+Maintainer: mod by CeF
+License: GPL-3.0-only
+Architecture: all
+OE: transmission
+Depends: enigma2
+Provides: enigma2-plugin-extensions-transmission, transmission, transmission-client
+Replaces: enigma2-plugin-extensions-transmission, enigma2-plugin-extensions-transmission-mod, transmission, transmission-client
+Conflicts: enigma2-plugin-extensions-transmission, enigma2-plugin-extensions-transmission-mod, transmission, transmission-client
+Homepage: https://transmissionbt.com/
+Source: https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5.tar.xz
+Filename: enigma2-plugin-extensions-transmission-zec_4.1.5-r3_mipsel.ipk
+Size: 14862668
+MD5Sum: 9b550f793e687b366cbcab748e783efc
+SHA256Sum: 6127dd1150f66b2c502849e80a44cc1b241249000ffc3e7db5916f971d295a1c
+
 Package: enigma2-plugin-skin-iflatfhd-zec
 Version: 7.1.1-r1
 Description: Full HD Skin for VTi images, powered by Nathanael and gordon55.

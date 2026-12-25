@@ -52,8 +52,20 @@
   },
   "iflatfhd/arm": {},
   "iflatfhd/mipsel": {},
-  "openwebif/arm": {},
-  "openwebif/mipsel": {},
+  "openwebif/arm": {
+    "enigma2-plugin-extensions-openwebif-zec": {
+      "version": "1.5.2-r2",
+      "filename": "enigma2-plugin-extensions-openwebif-zec_1.5.2-r2_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-openwebif-zec\nVersion: 1.5.2-r2\nDescription: Control your receiver with a browser.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six\nRecommends: python-ipaddress, aio-grab\nProvides: enigma2-plugin-extensions-openwebif\nReplaces: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nConflicts: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nHomepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif\nFilename: enigma2-plugin-extensions-openwebif-zec_1.5.2-r2_arm.ipk\nSize: 5235614\nMD5Sum: 078425768e4585ea73866eaef37e0aa8\nSHA256Sum: 903a9c80a83050b4dfbca4c60a66abfe8a40401bae4f331b2bc562c177a2a89f"
+    }
+  },
+  "openwebif/mipsel": {
+    "enigma2-plugin-extensions-openwebif-zec": {
+      "version": "1.5.2-r2",
+      "filename": "enigma2-plugin-extensions-openwebif-zec_1.5.2-r2_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-openwebif-zec\nVersion: 1.5.2-r2\nDescription: Control your receiver with a browser.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-cheetah, python-twisted-web, python-json, python-pyopenssl, python-compression, python-six\nRecommends: python-ipaddress, aio-grab\nProvides: enigma2-plugin-extensions-openwebif\nReplaces: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nConflicts: enigma2-plugin-extensions-openwebif, enigma2-plugin-extensions-openwebif-mod\nHomepage: https://github.com/E2OpenPlugins/e2openplugin-OpenWebif\nFilename: enigma2-plugin-extensions-openwebif-zec_1.5.2-r2_mipsel.ipk\nSize: 6561958\nMD5Sum: c87de318408cfc6a43d6a2481856ae10\nSHA256Sum: a7e090e0071b8e3b46e2d2cb387fb11604eeca3e32f62250e7abb1a30e89d7ad"
+    }
+  },
   "opkg-tools/arm": {},
   "opkg-tools/mipsel": {},
   "smarttaskmaster/arm": {},

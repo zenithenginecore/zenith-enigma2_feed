@@ -17,8 +17,20 @@
   "enhancedmoviecenter/mipsel": {},
   "epgexport/arm": {},
   "epgexport/mipsel": {},
-  "epgrefresh/arm": {},
-  "epgrefresh/mipsel": {},
+  "epgrefresh/arm": {
+    "enigma2-plugin-extensions-epgrefresh-zec": {
+      "version": "4.0.1-r2",
+      "filename": "enigma2-plugin-extensions-epgrefresh-zec_4.0.1-r2_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-epgrefresh-zec\nVersion: 4.0.1-r2\nDescription: Automatically refreshes EPG data in background or standby.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-sqlite3, python-xml, python-codecs\nProvides: enigma2-plugin-extensions-epgrefresh\nReplaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-epgrefresh-mod, enigma2-plugin-extensions-buyukbangpanel\nConflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-epgrefresh-mod, enigma2-plugin-extensions-buyukbangpanel\nHomepage: https://github.com/opendreambox/enigma2-plugins\nFilename: enigma2-plugin-extensions-epgrefresh-zec_4.0.1-r2_arm.ipk\nSize: 55648\nMD5Sum: 76584cb845eac4ccca079314cd30e0fe\nSHA256Sum: 7e49269696d53aa705ecf5d6ce5295f188fea9dba2faf272a3040a7ab653aa06"
+    }
+  },
+  "epgrefresh/mipsel": {
+    "enigma2-plugin-extensions-epgrefresh-zec": {
+      "version": "4.0.1-r2",
+      "filename": "enigma2-plugin-extensions-epgrefresh-zec_4.0.1-r2_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-epgrefresh-zec\nVersion: 4.0.1-r2\nDescription: Automatically refreshes EPG data in background or standby.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-sqlite3, python-xml, python-codecs\nProvides: enigma2-plugin-extensions-epgrefresh\nReplaces: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-epgrefresh-mod, enigma2-plugin-extensions-buyukbangpanel\nConflicts: enigma2-plugin-extensions-epgrefresh, enigma2-plugin-extensions-epgrefresh-mod, enigma2-plugin-extensions-buyukbangpanel\nHomepage: https://github.com/opendreambox/enigma2-plugins\nFilename: enigma2-plugin-extensions-epgrefresh-zec_4.0.1-r2_mipsel.ipk\nSize: 64680\nMD5Sum: 24feceb8fc15d76d91a185cb91770231\nSHA256Sum: 2ac13a1a8ac991ff319dabe0e92d54d56e6d96b1b12e1fec9419843e59236732"
+    }
+  },
   "fastchannelchange/arm": {
     "enigma2-plugin-systemplugins-fastchannelchange-zec": {
       "version": "16.0.1-r2",

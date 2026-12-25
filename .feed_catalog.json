@@ -62,8 +62,20 @@
       "stanza": "Package: enigma2-plugin-systemplugins-fastchannelchange-zec\nVersion: 16.0.1-r2\nDescription: Fast Channel Change (FCC) allows instant channel switching on Vu+ receivers with FBC tuners.\nSection: system\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-systemplugins\nDepends: enigma2\nProvides: enigma2-plugin-systemplugins-fastchannelchange\nReplaces: enigma2-plugin-systemplugins-fastchannelchange, enigma2-plugin-systemplugins-fastchannelchange-mod\nConflicts: enigma2-plugin-systemplugins-fastchannelchange, enigma2-plugin-systemplugins-fastchannelchange-mod\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-systemplugins-fastchannelchange-zec_16.0.1-r2_arm.ipk\nSize: 25714\nMD5Sum: ba0de0320f353a37e9eb3a135939e7b2\nSHA256Sum: 1e3ecc647e1e65556ad4d92303bf773f1330c449114db847da7b8d1cd4e51473"
     }
   },
-  "iflatfhd/arm": {},
-  "iflatfhd/mipsel": {},
+  "iflatfhd/arm": {
+    "enigma2-plugin-skin-iflatfhd-zec": {
+      "version": "7.1.1-r2",
+      "filename": "enigma2-plugin-skin-iflatfhd-zec_7.1.1-r2_arm.ipk",
+      "stanza": "Package: enigma2-plugin-skin-iflatfhd-zec\nVersion: 7.1.1-r2\nDescription: Full HD Skin for VTi images, powered by Nathanael and gordon55.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-skins\nDepends: enigma2, enigma2-plugin-systemplugins-exteventinfohandler\nRecommends: enigma2-plugin-extensions-vweather3\nProvides: enigma2-plugin-skin-iflatfhd\nReplaces: enigma2-plugin-skin-iflatfhd, enigma2-plugin-skin-iflatfhd-mod\nConflicts: enigma2-plugin-skin-iflatfhd, enigma2-plugin-skin-iflatfhd-mod\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-skin-iflatfhd-zec_7.1.1-r2_arm.ipk\nSize: 7688038\nMD5Sum: 77e68a015d7ef836950ae397c15b62d6\nSHA256Sum: a1a9564fcafcf59eaf9e57110be7a0f939b1ccd8ecc8dd0b93a9a9da01186f65"
+    }
+  },
+  "iflatfhd/mipsel": {
+    "enigma2-plugin-skin-iflatfhd-zec": {
+      "version": "7.1.1-r2",
+      "filename": "enigma2-plugin-skin-iflatfhd-zec_7.1.1-r2_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-skin-iflatfhd-zec\nVersion: 7.1.1-r2\nDescription: Full HD Skin for VTi images, powered by Nathanael and gordon55.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: vti-skins\nDepends: enigma2, enigma2-plugin-systemplugins-exteventinfohandler\nRecommends: enigma2-plugin-extensions-vweather3\nProvides: enigma2-plugin-skin-iflatfhd\nReplaces: enigma2-plugin-skin-iflatfhd, enigma2-plugin-skin-iflatfhd-mod\nConflicts: enigma2-plugin-skin-iflatfhd, enigma2-plugin-skin-iflatfhd-mod\nHomepage: https://www.vuplus-support.org\nFilename: enigma2-plugin-skin-iflatfhd-zec_7.1.1-r2_mipsel.ipk\nSize: 8176076\nMD5Sum: f6e797d1ac8925ee435ec56f875f3237\nSHA256Sum: 2ce738b4cb3b9e66bbce539beab6bcdd4d62ba4b691731ba694e4f6334cc72bf"
+    }
+  },
   "openwebif/arm": {
     "enigma2-plugin-extensions-openwebif-zec": {
       "version": "1.5.2-r2",

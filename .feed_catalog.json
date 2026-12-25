@@ -13,8 +13,20 @@
       "stanza": "Package: enigma2-plugin-extensions-automatic-fullbackup-zec\nVersion: 7.3.1-r2\nDescription: Automatic full backup and manual flashing for Broadcom and ARM based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-3.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2\nRecommends: ofgwrite, zip, bzip2, dosfstools, mtd-utils, mtd-utils-ubifs\nProvides: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-fullbackup\nReplaces: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-automatic-fullbackup-mod, enigma2-plugin-extensions-fullbackup, enigma2-plugin-extensions-fullbackup-mod\nConflicts: enigma2-plugin-extensions-automatic-fullbackup, enigma2-plugin-extensions-automatic-fullbackup-mod, enigma2-plugin-extensions-fullbackup, enigma2-plugin-extensions-fullbackup-mod\nHomepage: https://github.com/Dima73/automatic-full-backup\nFilename: enigma2-plugin-extensions-automatic-fullbackup-zec_7.3.1-r2_mipsel.ipk\nSize: 861450\nMD5Sum: 6f965bf940e665d4f0b87e30d7f55c3a\nSHA256Sum: efb506e45420b08079566503abb633273b69f4aa749ac086606d179f7bf19ef6"
     }
   },
-  "enhancedmoviecenter/arm": {},
-  "enhancedmoviecenter/mipsel": {},
+  "enhancedmoviecenter/arm": {
+    "enigma2-plugin-extensions-enhancedmoviecenter-zec": {
+      "version": "4.0.1-r2",
+      "filename": "enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r2_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-enhancedmoviecenter-zec\nVersion: 4.0.1-r2\nDescription: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-json, python-html\nRecommends: python-requests, python-imaging, python-mutagen\nProvides: enigma2-plugin-extensions-enhancedmoviecenter\nReplaces: enigma2-plugin-extensions-enhancedmoviecenter, enigma2-plugin-extensions-enhancedmoviecenter-mod\nConflicts: enigma2-plugin-extensions-enhancedmoviecenter, enigma2-plugin-extensions-enhancedmoviecenter-mod\nHomepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter\nFilename: enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r2_arm.ipk\nSize: 664880\nMD5Sum: 12a96827faa411db94259f139e29ef9c\nSHA256Sum: 65e7def7a3d92bd28805271edca3850f31a0f30a7775b888da931d8d56c02d90"
+    }
+  },
+  "enhancedmoviecenter/mipsel": {
+    "enigma2-plugin-extensions-enhancedmoviecenter-zec": {
+      "version": "4.0.1-r2",
+      "filename": "enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r2_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-enhancedmoviecenter-zec\nVersion: 4.0.1-r2\nDescription: Enhanced Movie Center (EMC) is an enhanced movielist replacement for Linux based receivers.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-json, python-html\nRecommends: python-requests, python-imaging, python-mutagen\nProvides: enigma2-plugin-extensions-enhancedmoviecenter\nReplaces: enigma2-plugin-extensions-enhancedmoviecenter, enigma2-plugin-extensions-enhancedmoviecenter-mod\nConflicts: enigma2-plugin-extensions-enhancedmoviecenter, enigma2-plugin-extensions-enhancedmoviecenter-mod\nHomepage: https://github.com/betonme/e2openplugin-EnhancedMovieCenter\nFilename: enigma2-plugin-extensions-enhancedmoviecenter-zec_4.0.1-r2_mipsel.ipk\nSize: 1109652\nMD5Sum: 65ff5210556ecff1d237085ee213049a\nSHA256Sum: 15d10d034911cbe219677ea95f74cd9a112c3a8fc37479963f5f3d9f37b3dae4"
+    }
+  },
   "epgexport/arm": {
     "enigma2-plugin-extensions-epgexport-zec": {
       "version": "1.5.1-r2",

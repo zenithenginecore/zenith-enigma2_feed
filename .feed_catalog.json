@@ -106,16 +106,16 @@
   },
   "smarttaskmaster/arm": {
     "enigma2-plugin-extensions-smarttaskmaster-zec": {
-      "version": "2.0.0-r1",
-      "filename": "enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r1_arm.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-smarttaskmaster-zec\nVersion: 2.0.0-r1\nDescription: Intelligent Automated System, Maintenance & Task Daemon.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-core, python-json, python-subprocess\nProvides: enigma2-plugin-extensions-smarttaskmaster\nReplaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nConflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nHomepage: https://github.com/zenithenginecore\nFilename: enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r1_arm.ipk\nSize: 1625428\nMD5Sum: a96409af41cd8438394cae2c7ea5e1f2\nSHA256Sum: 2f8cd38046b6ff4525194869fc3964ea2089d4520c89c2271a6e1cfa6e46f5e1"
+      "version": "2.0.0-r4",
+      "filename": "enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r4_arm.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-smarttaskmaster-zec\nVersion: 2.0.0-r4\nDescription: Intelligent Automated System, Maintenance & Task Daemon.\nSection: extra\nPriority: optional\nMaintainer: CeF\nLicense: Proprietary\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-core, python-ctypes, python-json, python-subprocess\nProvides: enigma2-plugin-extensions-smarttaskmaster\nReplaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nConflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nHomepage: https://github.com/zenithenginecore\nFilename: enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r4_arm.ipk\nSize: 2646974\nMD5Sum: f11997152deb347e50b64de30fd91bfb\nSHA256Sum: 7f453ffada578d5f08d9202ed8f0f2bb312c0db054f61a0e5327d7473bb933aa"
     }
   },
   "smarttaskmaster/mipsel": {
     "enigma2-plugin-extensions-smarttaskmaster-zec": {
-      "version": "2.0.0-r1",
-      "filename": "enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r1_mipsel.ipk",
-      "stanza": "Package: enigma2-plugin-extensions-smarttaskmaster-zec\nVersion: 2.0.0-r1\nDescription: Intelligent Automated System, Maintenance & Task Daemon.\nSection: extra\nPriority: optional\nMaintainer: mod by CeF\nLicense: GPL-2.0-only\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-core, python-json, python-subprocess\nProvides: enigma2-plugin-extensions-smarttaskmaster\nReplaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nConflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nHomepage: https://github.com/zenithenginecore\nFilename: enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r1_mipsel.ipk\nSize: 1672726\nMD5Sum: 492256bd057e563f9343870822b58828\nSHA256Sum: 1a9980783e6ea2519680eb76f4a5b5bda6912640fc53ad51bd52d64b6b230fe0"
+      "version": "2.0.0-r4",
+      "filename": "enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r4_mipsel.ipk",
+      "stanza": "Package: enigma2-plugin-extensions-smarttaskmaster-zec\nVersion: 2.0.0-r4\nDescription: Intelligent Automated System, Maintenance & Task Daemon.\nSection: extra\nPriority: optional\nMaintainer: CeF\nLicense: Proprietary\nArchitecture: all\nOE: enigma2-plugins\nDepends: enigma2, python-core, python-ctypes, python-json, python-subprocess\nProvides: enigma2-plugin-extensions-smarttaskmaster\nReplaces: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nConflicts: enigma2-plugin-extensions-smarttaskmaster, enigma2-plugin-extensions-smarttaskmaster-mod, enigma2-plugin-extensions-startuptostandby\nHomepage: https://github.com/zenithenginecore\nFilename: enigma2-plugin-extensions-smarttaskmaster-zec_2.0.0-r4_mipsel.ipk\nSize: 2704162\nMD5Sum: 6af1458697c92be0031b07cbe0fab88e\nSHA256Sum: 3b49c28b5aa1bada264d24775d8fb597806031e0c789e631a4f428b36ee9aadc"
     }
   },
   "transmission/arm": {
